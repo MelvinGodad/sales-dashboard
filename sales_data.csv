@@ -1,0 +1,1501 @@
+Order ID,Date,Product,Category,Region,Company,Quantity,Unit Price,Total Sales
+ORD-10000,2024-03-08,Mouse,Electronics,South,UrbanGear,1,95989.51,95989.51
+ORD-10001,2024-03-16,Sneakers,Clothing,North,GlobalMart,3,4551.29,13653.87
+ORD-10002,2024-02-17,T-Shirt,Clothing,South,UrbanGear,3,2136.93,6410.79
+ORD-10003,2024-12-14,Cookbook,Books,West,UrbanGear,4,1721.27,6885.08
+ORD-10004,2024-12-14,Jacket,Clothing,South,UrbanGear,3,956.93,2870.79
+ORD-10005,2024-05-31,Smartphone,Electronics,North,GreenHome,3,20813.73,62441.19
+ORD-10006,2024-06-07,Headphones,Electronics,East,TechFlow,3,83354.64,250063.92
+ORD-10007,2024-09-20,Cookbook,Books,South,UrbanGear,2,1297.09,2594.18
+ORD-10008,2024-07-06,Monitor,Electronics,South,GlobalMart,3,19470.03,58410.09
+ORD-10009,2024-04-18,Chair,Home & Garden,West,UrbanGear,1,5233.99,5233.99
+ORD-10010,2024-07-19,Biography,Books,East,UrbanGear,2,716.68,1433.36
+ORD-10011,2024-12-09,Hat,Clothing,West,GreenHome,3,2924.49,8773.47
+ORD-10012,2024-10-17,Sneakers,Clothing,North,BookWorld,5,1306.14,6530.7
+ORD-10013,2024-12-30,Comic,Books,West,GlobalMart,3,1960.86,5882.58
+ORD-10014,2024-06-18,Table,Home & Garden,East,GlobalMart,3,3785.4,11356.2
+ORD-10015,2024-09-07,Mouse,Electronics,East,GreenHome,2,137475.89,274951.78
+ORD-10016,2024-06-10,Smartphone,Electronics,West,TechFlow,1,56496.83,56496.83
+ORD-10017,2024-09-03,Smartphone,Electronics,East,BookWorld,2,75305.49,150610.98
+ORD-10018,2024-08-14,T-Shirt,Clothing,North,TechFlow,3,3659.43,10978.29
+ORD-10019,2024-04-25,Cookbook,Books,North,BookWorld,3,752.63,2257.89
+ORD-10020,2024-03-14,Smartphone,Electronics,West,UrbanGear,2,79421.99,158843.98
+ORD-10021,2024-02-20,Mouse,Electronics,East,GreenHome,3,43530.56,130591.68
+ORD-10022,2024-05-05,Cookbook,Books,East,BookWorld,3,435.45,1306.35
+ORD-10023,2024-07-27,Lamp,Home & Garden,East,UrbanGear,3,9416.36,28249.08
+ORD-10024,2024-04-13,Comic,Books,East,UrbanGear,2,1349.53,2699.06
+ORD-10025,2024-09-16,Comic,Books,North,GlobalMart,4,419.43,1677.72
+ORD-10026,2024-03-06,Monitor,Electronics,North,UrbanGear,2,44146.63,88293.26
+ORD-10027,2024-03-19,Smartphone,Electronics,West,BookWorld,2,118474.58,236949.16
+ORD-10028,2024-03-30,Laptop,Electronics,South,BookWorld,3,129311.14,387933.42
+ORD-10029,2024-12-18,Cookbook,Books,East,TechFlow,5,659.17,3295.85
+ORD-10030,2024-04-11,Jeans,Clothing,South,GreenHome,2,3013.44,6026.88
+ORD-10031,2024-01-05,Fiction Novel,Books,West,BookWorld,2,1886.29,3772.58
+ORD-10032,2024-06-16,T-Shirt,Clothing,North,GreenHome,2,2335.94,4671.88
+ORD-10033,2024-02-29,Chair,Home & Garden,South,BookWorld,2,5975.16,11950.32
+ORD-10034,2024-06-03,Lamp,Home & Garden,East,BookWorld,2,11995.85,23991.7
+ORD-10035,2024-06-03,Sneakers,Clothing,North,BookWorld,4,2070.25,8281.0
+ORD-10036,2024-11-20,Comic,Books,East,UrbanGear,2,892.63,1785.26
+ORD-10037,2024-01-18,Mouse,Electronics,East,TechFlow,3,100622.35,301867.05
+ORD-10038,2024-08-29,Headphones,Electronics,West,UrbanGear,1,47975.03,47975.03
+ORD-10039,2024-05-16,Fiction Novel,Books,East,GreenHome,1,1324.78,1324.78
+ORD-10040,2024-03-20,Sneakers,Clothing,West,BookWorld,2,2556.99,5113.98
+ORD-10041,2024-03-17,Science Textbook,Books,East,TechFlow,5,564.88,2824.4
+ORD-10042,2024-03-10,Plant Pot,Home & Garden,South,BookWorld,4,11379.87,45519.48
+ORD-10043,2024-07-20,Fiction Novel,Books,South,GlobalMart,1,1687.36,1687.36
+ORD-10044,2024-02-14,Smartphone,Electronics,South,BookWorld,2,45521.95,91043.9
+ORD-10045,2024-01-05,Cookbook,Books,West,TechFlow,6,1775.33,10651.98
+ORD-10046,2024-09-04,Plant Pot,Home & Garden,North,GlobalMart,4,10774.18,43096.72
+ORD-10047,2024-09-04,Jacket,Clothing,West,GreenHome,3,4720.55,14161.65
+ORD-10048,2024-09-08,Biography,Books,South,UrbanGear,5,827.54,4137.7
+ORD-10049,2024-12-08,Chair,Home & Garden,South,GreenHome,2,9939.56,19879.12
+ORD-10050,2024-07-23,Sneakers,Clothing,South,GreenHome,4,4909.67,19638.68
+ORD-10051,2024-03-09,Jacket,Clothing,West,UrbanGear,3,4870.59,14611.77
+ORD-10052,2024-06-02,Lamp,Home & Garden,East,TechFlow,4,8719.07,34876.28
+ORD-10053,2024-12-17,Mouse,Electronics,North,GlobalMart,3,39209.74,117629.22
+ORD-10054,2024-07-15,Smartphone,Electronics,East,UrbanGear,3,30923.94,92771.82
+ORD-10055,2024-03-24,Table,Home & Garden,South,GlobalMart,1,10362.61,10362.61
+ORD-10056,2024-02-05,Table,Home & Garden,East,GlobalMart,3,18653.12,55959.36
+ORD-10057,2024-03-08,Jeans,Clothing,West,TechFlow,4,3478.74,13914.96
+ORD-10058,2024-05-16,Plant Pot,Home & Garden,East,TechFlow,2,18794.8,37589.6
+ORD-10059,2024-12-09,Laptop,Electronics,East,GreenHome,4,36486.45,145945.8
+ORD-10060,2024-07-03,Headphones,Electronics,North,TechFlow,2,22072.67,44145.34
+ORD-10061,2024-07-17,Plant Pot,Home & Garden,South,BookWorld,1,14888.27,14888.27
+ORD-10062,2024-04-22,Chair,Home & Garden,South,TechFlow,1,16416.67,16416.67
+ORD-10063,2024-11-10,Comic,Books,West,GlobalMart,5,734.4,3672.0
+ORD-10064,2024-03-21,Smartphone,Electronics,South,BookWorld,2,79980.2,159960.4
+ORD-10065,2024-12-03,Smartphone,Electronics,South,TechFlow,3,137913.67,413741.01
+ORD-10066,2024-09-25,Mouse,Electronics,West,GlobalMart,1,20305.69,20305.69
+ORD-10067,2024-11-17,Comic,Books,East,GreenHome,5,794.3,3971.5
+ORD-10068,2024-03-09,Sneakers,Clothing,North,GlobalMart,4,1698.53,6794.12
+ORD-10069,2024-12-17,Laptop,Electronics,East,GreenHome,3,22181.89,66545.67
+ORD-10070,2024-05-08,Jeans,Clothing,North,GlobalMart,5,3119.51,15597.55
+ORD-10071,2024-01-23,Sneakers,Clothing,East,TechFlow,1,1639.13,1639.13
+ORD-10072,2024-04-27,Chair,Home & Garden,South,GlobalMart,1,4403.25,4403.25
+ORD-10073,2024-04-19,Science Textbook,Books,South,GlobalMart,5,1127.3,5636.5
+ORD-10074,2024-04-15,Comic,Books,North,BookWorld,6,234.56,1407.36
+ORD-10075,2024-10-20,Jeans,Clothing,East,GlobalMart,4,4388.95,17555.8
+ORD-10076,2024-08-25,Biography,Books,South,GlobalMart,5,1902.25,9511.25
+ORD-10077,2024-08-05,Comic,Books,West,BookWorld,5,434.21,2171.05
+ORD-10078,2024-02-08,Monitor,Electronics,East,BookWorld,1,10477.3,10477.3
+ORD-10079,2024-07-13,Table,Home & Garden,West,GreenHome,2,18688.13,37376.26
+ORD-10080,2024-07-01,Mouse,Electronics,West,GreenHome,2,13185.59,26371.18
+ORD-10081,2024-03-09,Jeans,Clothing,North,UrbanGear,1,3617.24,3617.24
+ORD-10082,2024-01-18,Rug,Home & Garden,South,TechFlow,3,5709.75,17129.25
+ORD-10083,2024-07-05,Monitor,Electronics,North,GreenHome,1,77243.85,77243.85
+ORD-10084,2024-07-20,Comic,Books,East,TechFlow,2,893.93,1787.86
+ORD-10085,2024-07-16,Headphones,Electronics,North,GlobalMart,2,71536.14,143072.28
+ORD-10086,2024-06-25,Sneakers,Clothing,North,BookWorld,4,3035.0,12140.0
+ORD-10087,2024-05-27,Chair,Home & Garden,South,UrbanGear,2,15218.85,30437.7
+ORD-10088,2024-11-12,Rug,Home & Garden,North,GlobalMart,3,2219.8,6659.4
+ORD-10089,2024-08-06,Biography,Books,East,GlobalMart,6,1740.93,10445.58
+ORD-10090,2024-06-14,Plant Pot,Home & Garden,East,UrbanGear,2,6125.81,12251.62
+ORD-10091,2024-07-12,Fiction Novel,Books,East,GreenHome,2,1017.3,2034.6
+ORD-10092,2024-06-30,Hat,Clothing,West,UrbanGear,2,1208.43,2416.86
+ORD-10093,2024-07-31,Monitor,Electronics,North,BookWorld,1,105270.7,105270.7
+ORD-10094,2024-11-25,Monitor,Electronics,West,GreenHome,4,6476.04,25904.16
+ORD-10095,2024-08-17,T-Shirt,Clothing,West,UrbanGear,3,506.62,1519.86
+ORD-10096,2024-12-14,Hat,Clothing,East,UrbanGear,5,3111.9,15559.5
+ORD-10097,2024-01-03,Lamp,Home & Garden,East,UrbanGear,3,6488.56,19465.68
+ORD-10098,2024-05-09,Table,Home & Garden,East,TechFlow,3,9087.74,27263.22
+ORD-10099,2024-10-08,Mouse,Electronics,East,GlobalMart,1,96787.17,96787.17
+ORD-10100,2024-11-07,Monitor,Electronics,East,TechFlow,3,75218.12,225654.36
+ORD-10101,2024-08-13,Mouse,Electronics,West,BookWorld,3,23187.5,69562.5
+ORD-10102,2024-07-10,Plant Pot,Home & Garden,South,UrbanGear,1,9063.4,9063.4
+ORD-10103,2024-05-21,Laptop,Electronics,South,GlobalMart,3,86604.92,259814.76
+ORD-10104,2024-12-26,Jeans,Clothing,South,TechFlow,1,1372.62,1372.62
+ORD-10105,2024-06-19,Jeans,Clothing,East,TechFlow,5,658.55,3292.75
+ORD-10106,2024-04-26,Cookbook,Books,West,UrbanGear,5,220.08,1100.4
+ORD-10107,2024-10-30,Mouse,Electronics,South,TechFlow,1,63964.27,63964.27
+ORD-10108,2024-03-02,Table,Home & Garden,East,TechFlow,3,16286.68,48860.04
+ORD-10109,2024-04-28,Jeans,Clothing,South,UrbanGear,3,3711.12,11133.36
+ORD-10110,2024-08-06,Science Textbook,Books,North,GlobalMart,6,1132.17,6793.02
+ORD-10111,2024-04-22,Jacket,Clothing,North,GlobalMart,2,3228.48,6456.96
+ORD-10112,2024-04-15,Table,Home & Garden,South,UrbanGear,1,15685.9,15685.9
+ORD-10113,2024-10-14,Chair,Home & Garden,South,UrbanGear,4,15365.05,61460.2
+ORD-10114,2024-07-11,Mouse,Electronics,South,GreenHome,2,10400.82,20801.64
+ORD-10115,2024-07-13,Science Textbook,Books,South,GlobalMart,6,1655.19,9931.14
+ORD-10116,2024-02-12,Biography,Books,East,GreenHome,1,665.7,665.7
+ORD-10117,2024-09-30,Science Textbook,Books,West,GlobalMart,2,1000.42,2000.84
+ORD-10118,2024-04-23,Laptop,Electronics,North,UrbanGear,1,88240.08,88240.08
+ORD-10119,2024-03-30,Lamp,Home & Garden,North,UrbanGear,4,2624.18,10496.72
+ORD-10120,2024-12-18,Biography,Books,East,GlobalMart,3,1499.64,4498.92
+ORD-10121,2024-05-30,Smartphone,Electronics,South,BookWorld,3,116116.41,348349.23
+ORD-10122,2024-04-18,Smartphone,Electronics,West,UrbanGear,3,84220.06,252660.18
+ORD-10123,2024-05-24,Fiction Novel,Books,West,BookWorld,1,640.41,640.41
+ORD-10124,2024-01-18,Jeans,Clothing,North,GlobalMart,3,3761.92,11285.76
+ORD-10125,2024-04-13,Chair,Home & Garden,North,TechFlow,1,1796.5,1796.5
+ORD-10126,2024-12-21,Science Textbook,Books,West,BookWorld,2,1389.04,2778.08
+ORD-10127,2024-04-01,Biography,Books,North,UrbanGear,2,1011.09,2022.18
+ORD-10128,2024-01-27,Hat,Clothing,South,UrbanGear,3,1869.29,5607.87
+ORD-10129,2024-06-11,Jacket,Clothing,North,UrbanGear,1,2237.63,2237.63
+ORD-10130,2024-02-22,Cookbook,Books,East,GreenHome,1,1889.19,1889.19
+ORD-10131,2024-04-04,Fiction Novel,Books,North,GreenHome,6,822.7,4936.2
+ORD-10132,2024-04-10,Table,Home & Garden,South,GlobalMart,1,2829.23,2829.23
+ORD-10133,2024-05-09,Lamp,Home & Garden,West,UrbanGear,4,3366.33,13465.32
+ORD-10134,2024-09-18,Rug,Home & Garden,North,UrbanGear,3,2232.79,6698.37
+ORD-10135,2024-04-08,Monitor,Electronics,East,TechFlow,1,50941.78,50941.78
+ORD-10136,2024-06-22,T-Shirt,Clothing,North,BookWorld,1,3552.73,3552.73
+ORD-10137,2024-11-01,Cookbook,Books,East,TechFlow,5,1808.07,9040.35
+ORD-10138,2024-07-01,Lamp,Home & Garden,North,GlobalMart,2,17769.93,35539.86
+ORD-10139,2024-09-11,Sneakers,Clothing,West,BookWorld,5,4958.65,24793.25
+ORD-10140,2024-10-23,Headphones,Electronics,South,GreenHome,3,94822.78,284468.34
+ORD-10141,2024-08-03,Biography,Books,West,TechFlow,5,1786.87,8934.35
+ORD-10142,2024-08-10,Smartphone,Electronics,North,GreenHome,1,26817.71,26817.71
+ORD-10143,2024-08-22,Lamp,Home & Garden,East,GlobalMart,4,17002.4,68009.6
+ORD-10144,2024-01-01,Comic,Books,East,BookWorld,3,1817.44,5452.32
+ORD-10145,2024-11-21,Science Textbook,Books,West,TechFlow,2,1803.72,3607.44
+ORD-10146,2024-01-29,Headphones,Electronics,East,GreenHome,2,106864.28,213728.56
+ORD-10147,2024-10-23,Chair,Home & Garden,South,TechFlow,4,13142.18,52568.72
+ORD-10148,2024-11-09,Jacket,Clothing,West,UrbanGear,5,3799.22,18996.1
+ORD-10149,2024-07-12,Table,Home & Garden,North,GlobalMart,3,14287.54,42862.62
+ORD-10150,2024-09-12,Fiction Novel,Books,South,TechFlow,5,1326.74,6633.7
+ORD-10151,2024-07-08,Chair,Home & Garden,West,GreenHome,2,14940.83,29881.66
+ORD-10152,2024-06-22,Comic,Books,West,TechFlow,6,1785.4,10712.4
+ORD-10153,2024-04-18,Rug,Home & Garden,West,GlobalMart,1,13165.93,13165.93
+ORD-10154,2024-12-26,Hat,Clothing,West,GreenHome,5,3378.17,16890.85
+ORD-10155,2024-06-01,Rug,Home & Garden,North,GreenHome,2,9027.95,18055.9
+ORD-10156,2024-05-25,Headphones,Electronics,East,UrbanGear,3,30083.66,90250.98
+ORD-10157,2024-04-28,Headphones,Electronics,West,TechFlow,3,91242.56,273727.68
+ORD-10158,2024-02-03,Science Textbook,Books,West,BookWorld,5,528.78,2643.9
+ORD-10159,2024-03-30,Biography,Books,South,BookWorld,3,1668.71,5006.13
+ORD-10160,2024-06-30,Science Textbook,Books,South,GreenHome,3,263.2,789.6
+ORD-10161,2024-11-22,Table,Home & Garden,South,TechFlow,2,14215.09,28430.18
+ORD-10162,2024-11-26,Jacket,Clothing,South,TechFlow,7,1308.29,9158.03
+ORD-10163,2024-10-22,Comic,Books,East,GreenHome,1,1191.34,1191.34
+ORD-10164,2024-02-01,Rug,Home & Garden,North,UrbanGear,1,19052.89,19052.89
+ORD-10165,2024-05-22,Smartphone,Electronics,West,TechFlow,2,5533.32,11066.64
+ORD-10166,2024-08-27,Fiction Novel,Books,East,TechFlow,4,1946.33,7785.32
+ORD-10167,2024-04-11,Table,Home & Garden,South,GreenHome,3,10893.37,32680.11
+ORD-10168,2024-01-14,Rug,Home & Garden,North,BookWorld,4,4288.12,17152.48
+ORD-10169,2024-08-02,Sneakers,Clothing,West,UrbanGear,4,522.99,2091.96
+ORD-10170,2024-08-10,Plant Pot,Home & Garden,East,UrbanGear,2,1194.44,2388.88
+ORD-10171,2024-08-30,Sneakers,Clothing,West,BookWorld,1,558.44,558.44
+ORD-10172,2024-01-27,Table,Home & Garden,North,BookWorld,2,14124.69,28249.38
+ORD-10173,2024-02-08,Jacket,Clothing,East,GreenHome,4,2435.27,9741.08
+ORD-10174,2024-02-29,Fiction Novel,Books,North,UrbanGear,2,812.67,1625.34
+ORD-10175,2024-12-14,Jeans,Clothing,East,TechFlow,4,3702.84,14811.36
+ORD-10176,2024-09-30,Sneakers,Clothing,East,UrbanGear,1,3090.64,3090.64
+ORD-10177,2024-02-27,Table,Home & Garden,West,TechFlow,3,4032.97,12098.91
+ORD-10178,2024-07-26,Fiction Novel,Books,East,TechFlow,3,1331.83,3995.49
+ORD-10179,2024-04-20,Plant Pot,Home & Garden,South,GreenHome,1,9740.37,9740.37
+ORD-10180,2024-07-08,Smartphone,Electronics,West,GlobalMart,2,52352.64,104705.28
+ORD-10181,2024-02-11,Biography,Books,East,TechFlow,6,1784.35,10706.1
+ORD-10182,2024-05-13,Plant Pot,Home & Garden,North,TechFlow,2,12671.99,25343.98
+ORD-10183,2024-10-11,Monitor,Electronics,North,UrbanGear,3,128187.68,384563.04
+ORD-10184,2024-12-07,Headphones,Electronics,West,GlobalMart,5,57332.07,286660.35
+ORD-10185,2024-12-18,Biography,Books,West,UrbanGear,6,966.94,5801.64
+ORD-10186,2024-10-20,Smartphone,Electronics,East,GreenHome,1,134078.0,134078.0
+ORD-10187,2024-05-30,T-Shirt,Clothing,North,BookWorld,4,4597.83,18391.32
+ORD-10188,2024-03-24,Biography,Books,North,GlobalMart,6,1344.45,8066.7
+ORD-10189,2024-04-30,Hat,Clothing,North,GreenHome,4,4350.13,17400.52
+ORD-10190,2024-10-24,Science Textbook,Books,West,GreenHome,3,538.12,1614.36
+ORD-10191,2024-08-02,Plant Pot,Home & Garden,East,UrbanGear,2,19360.47,38720.94
+ORD-10192,2024-05-23,Comic,Books,East,GreenHome,6,626.14,3756.84
+ORD-10193,2024-07-17,Fiction Novel,Books,South,GlobalMart,5,1336.87,6684.35
+ORD-10194,2024-08-23,Fiction Novel,Books,West,BookWorld,1,269.04,269.04
+ORD-10195,2024-02-24,Table,Home & Garden,East,GlobalMart,2,19158.44,38316.88
+ORD-10196,2024-12-10,Headphones,Electronics,South,GreenHome,2,38904.81,77809.62
+ORD-10197,2024-08-21,Science Textbook,Books,South,UrbanGear,3,1760.92,5282.76
+ORD-10198,2024-10-26,Headphones,Electronics,East,TechFlow,2,131033.65,262067.3
+ORD-10199,2024-07-17,Monitor,Electronics,South,UrbanGear,3,40117.7,120353.1
+ORD-10200,2024-01-03,Table,Home & Garden,West,GreenHome,3,18011.65,54034.95
+ORD-10201,2024-09-25,Plant Pot,Home & Garden,South,BookWorld,3,2250.99,6752.97
+ORD-10202,2024-02-13,Monitor,Electronics,West,BookWorld,2,59060.87,118121.74
+ORD-10203,2024-03-16,Laptop,Electronics,South,UrbanGear,2,32994.16,65988.32
+ORD-10204,2024-09-19,Mouse,Electronics,North,TechFlow,1,72513.83,72513.83
+ORD-10205,2024-11-14,T-Shirt,Clothing,West,GlobalMart,3,3070.69,9212.07
+ORD-10206,2024-04-26,Mouse,Electronics,East,TechFlow,1,101147.03,101147.03
+ORD-10207,2024-11-30,Fiction Novel,Books,South,TechFlow,6,659.79,3958.74
+ORD-10208,2024-05-23,Hat,Clothing,South,UrbanGear,4,1022.6,4090.4
+ORD-10209,2024-08-11,Jeans,Clothing,North,GlobalMart,4,2763.68,11054.72
+ORD-10210,2024-10-01,Jacket,Clothing,North,BookWorld,1,4491.57,4491.57
+ORD-10211,2024-07-28,Rug,Home & Garden,North,BookWorld,4,18698.67,74794.68
+ORD-10212,2024-01-13,Comic,Books,West,UrbanGear,3,211.09,633.27
+ORD-10213,2024-08-14,Comic,Books,West,GreenHome,2,1719.06,3438.12
+ORD-10214,2024-01-02,T-Shirt,Clothing,South,GlobalMart,3,1403.25,4209.75
+ORD-10215,2024-12-30,Headphones,Electronics,West,BookWorld,4,128193.37,512773.48
+ORD-10216,2024-09-23,Biography,Books,West,GreenHome,3,1231.39,3694.17
+ORD-10217,2024-01-15,Rug,Home & Garden,East,TechFlow,4,19996.72,79986.88
+ORD-10218,2024-06-07,Science Textbook,Books,North,GreenHome,1,612.04,612.04
+ORD-10219,2024-08-30,Headphones,Electronics,West,UrbanGear,2,131059.82,262119.64
+ORD-10220,2024-11-08,Mouse,Electronics,South,TechFlow,3,60451.92,181355.76
+ORD-10221,2024-12-08,Jeans,Clothing,East,TechFlow,5,4942.67,24713.35
+ORD-10222,2024-01-22,Science Textbook,Books,South,GreenHome,5,1241.45,6207.25
+ORD-10223,2024-09-06,Cookbook,Books,South,UrbanGear,4,1259.0,5036.0
+ORD-10224,2024-07-30,Headphones,Electronics,South,GreenHome,3,67033.07,201099.21
+ORD-10225,2024-11-13,Jacket,Clothing,South,UrbanGear,1,3909.03,3909.03
+ORD-10226,2024-10-16,Mouse,Electronics,North,UrbanGear,3,52859.24,158577.72
+ORD-10227,2024-10-17,Fiction Novel,Books,West,GlobalMart,6,1379.04,8274.24
+ORD-10228,2024-03-10,Table,Home & Garden,West,GreenHome,1,15460.79,15460.79
+ORD-10229,2024-09-28,Laptop,Electronics,South,BookWorld,3,17734.81,53204.43
+ORD-10230,2024-10-22,Rug,Home & Garden,South,BookWorld,1,18906.84,18906.84
+ORD-10231,2024-03-14,Monitor,Electronics,North,BookWorld,3,84165.39,252496.17
+ORD-10232,2024-08-14,Biography,Books,North,TechFlow,1,1638.51,1638.51
+ORD-10233,2024-07-13,Chair,Home & Garden,South,GlobalMart,4,16583.81,66335.24
+ORD-10234,2024-06-30,Science Textbook,Books,South,TechFlow,6,697.59,4185.54
+ORD-10235,2024-10-01,Hat,Clothing,North,GlobalMart,3,4085.52,12256.56
+ORD-10236,2024-04-21,Rug,Home & Garden,North,GlobalMart,4,14352.78,57411.12
+ORD-10237,2024-09-13,Biography,Books,West,GlobalMart,5,1311.84,6559.2
+ORD-10238,2024-10-20,Lamp,Home & Garden,East,GreenHome,3,4770.92,14312.76
+ORD-10239,2024-12-10,Comic,Books,South,GlobalMart,3,619.48,1858.44
+ORD-10240,2024-06-03,Science Textbook,Books,West,GlobalMart,4,625.05,2500.2
+ORD-10241,2024-09-13,Monitor,Electronics,West,UrbanGear,3,137489.8,412469.4
+ORD-10242,2024-10-29,Jeans,Clothing,South,GlobalMart,5,3556.83,17784.15
+ORD-10243,2024-09-20,T-Shirt,Clothing,North,GlobalMart,5,4788.9,23944.5
+ORD-10244,2024-10-04,Table,Home & Garden,East,GlobalMart,3,1943.49,5830.47
+ORD-10245,2024-01-01,Smartphone,Electronics,South,UrbanGear,2,27321.45,54642.9
+ORD-10246,2024-06-05,Mouse,Electronics,North,BookWorld,1,136963.53,136963.53
+ORD-10247,2024-08-30,Lamp,Home & Garden,North,GlobalMart,3,18104.46,54313.38
+ORD-10248,2024-05-29,Comic,Books,East,BookWorld,3,1843.49,5530.47
+ORD-10249,2024-07-19,Jacket,Clothing,North,TechFlow,2,1348.25,2696.5
+ORD-10250,2024-11-08,Headphones,Electronics,East,BookWorld,2,67022.53,134045.06
+ORD-10251,2024-07-17,Mouse,Electronics,South,BookWorld,1,148805.18,148805.18
+ORD-10252,2024-06-27,Rug,Home & Garden,South,GlobalMart,1,18369.62,18369.62
+ORD-10253,2024-03-13,T-Shirt,Clothing,South,GlobalMart,1,4960.56,4960.56
+ORD-10254,2024-03-26,Table,Home & Garden,East,GlobalMart,4,14321.19,57284.76
+ORD-10255,2024-08-13,Laptop,Electronics,South,BookWorld,3,130053.7,390161.1
+ORD-10256,2024-04-09,Chair,Home & Garden,South,BookWorld,4,18465.17,73860.68
+ORD-10257,2024-06-08,Plant Pot,Home & Garden,East,UrbanGear,2,6489.42,12978.84
+ORD-10258,2024-07-23,T-Shirt,Clothing,North,TechFlow,5,1378.56,6892.8
+ORD-10259,2024-07-17,Smartphone,Electronics,South,GlobalMart,2,83542.96,167085.92
+ORD-10260,2024-11-19,Chair,Home & Garden,East,BookWorld,3,11241.77,33725.31
+ORD-10261,2024-12-10,Table,Home & Garden,North,GlobalMart,4,19364.76,77459.04
+ORD-10262,2024-06-13,Science Textbook,Books,North,BookWorld,6,1538.55,9231.3
+ORD-10263,2024-09-16,Hat,Clothing,West,GreenHome,2,3489.76,6979.52
+ORD-10264,2024-10-04,Hat,Clothing,North,GlobalMart,3,4616.21,13848.63
+ORD-10265,2024-02-11,Chair,Home & Garden,North,GlobalMart,1,11273.54,11273.54
+ORD-10266,2024-08-13,Biography,Books,West,BookWorld,1,788.67,788.67
+ORD-10267,2024-06-02,Biography,Books,North,GlobalMart,3,1387.31,4161.93
+ORD-10268,2024-11-25,Biography,Books,West,BookWorld,8,759.91,6079.28
+ORD-10269,2024-06-23,Lamp,Home & Garden,West,GlobalMart,1,10056.39,10056.39
+ORD-10270,2024-02-17,Jacket,Clothing,North,GreenHome,4,3254.65,13018.6
+ORD-10271,2024-11-15,Jeans,Clothing,South,GreenHome,3,3691.78,11075.34
+ORD-10272,2024-12-31,Monitor,Electronics,East,GlobalMart,3,34599.68,103799.04
+ORD-10273,2024-12-12,Science Textbook,Books,West,TechFlow,3,680.53,2041.59
+ORD-10274,2024-08-08,Plant Pot,Home & Garden,West,BookWorld,1,17956.83,17956.83
+ORD-10275,2024-06-20,Plant Pot,Home & Garden,North,GlobalMart,3,15462.3,46386.9
+ORD-10276,2024-01-27,T-Shirt,Clothing,West,BookWorld,1,4429.42,4429.42
+ORD-10277,2024-05-14,Headphones,Electronics,East,BookWorld,2,70750.45,141500.9
+ORD-10278,2024-05-22,Sneakers,Clothing,South,GreenHome,4,3650.52,14602.08
+ORD-10279,2024-04-13,Fiction Novel,Books,North,GlobalMart,3,697.04,2091.12
+ORD-10280,2024-12-17,Monitor,Electronics,West,GreenHome,3,41329.28,123987.84
+ORD-10281,2024-12-06,Laptop,Electronics,South,BookWorld,3,96146.11,288438.33
+ORD-10282,2024-11-06,Jacket,Clothing,West,BookWorld,6,1752.57,10515.42
+ORD-10283,2024-10-16,Rug,Home & Garden,West,BookWorld,4,17035.7,68142.8
+ORD-10284,2024-06-08,Hat,Clothing,East,TechFlow,5,2258.62,11293.1
+ORD-10285,2024-08-04,Laptop,Electronics,North,TechFlow,2,87298.82,174597.64
+ORD-10286,2024-03-22,Lamp,Home & Garden,East,UrbanGear,3,3841.52,11524.56
+ORD-10287,2024-07-20,Laptop,Electronics,East,GreenHome,1,25215.96,25215.96
+ORD-10288,2024-10-13,Plant Pot,Home & Garden,South,TechFlow,3,13116.0,39348.0
+ORD-10289,2024-12-26,Hat,Clothing,North,BookWorld,4,3477.93,13911.72
+ORD-10290,2024-11-07,Rug,Home & Garden,South,BookWorld,2,8521.44,17042.88
+ORD-10291,2024-03-24,Mouse,Electronics,East,UrbanGear,3,31308.64,93925.92
+ORD-10292,2024-07-03,Laptop,Electronics,South,UrbanGear,1,26602.56,26602.56
+ORD-10293,2024-01-07,Sneakers,Clothing,East,GreenHome,4,2712.11,10848.44
+ORD-10294,2024-11-24,Cookbook,Books,North,GreenHome,3,1694.5,5083.5
+ORD-10295,2024-01-23,Table,Home & Garden,North,BookWorld,4,19713.31,78853.24
+ORD-10296,2024-09-26,Headphones,Electronics,East,BookWorld,2,143402.94,286805.88
+ORD-10297,2024-01-30,Table,Home & Garden,North,GreenHome,1,19106.62,19106.62
+ORD-10298,2024-01-24,Lamp,Home & Garden,North,GlobalMart,2,7296.2,14592.4
+ORD-10299,2024-07-14,Mouse,Electronics,West,GlobalMart,2,145298.21,290596.42
+ORD-10300,2024-10-12,T-Shirt,Clothing,North,BookWorld,4,694.38,2777.52
+ORD-10301,2024-12-14,Laptop,Electronics,North,UrbanGear,2,26885.65,53771.3
+ORD-10302,2024-03-08,Rug,Home & Garden,East,GreenHome,4,17017.54,68070.16
+ORD-10303,2024-12-21,Hat,Clothing,North,BookWorld,3,3973.11,11919.33
+ORD-10304,2024-02-25,Fiction Novel,Books,West,UrbanGear,3,306.4,919.2
+ORD-10305,2024-12-20,Biography,Books,West,UrbanGear,6,912.23,5473.38
+ORD-10306,2024-12-08,Chair,Home & Garden,East,TechFlow,4,14415.29,57661.16
+ORD-10307,2024-03-11,Jacket,Clothing,East,GreenHome,2,2033.98,4067.96
+ORD-10308,2024-09-01,Table,Home & Garden,South,UrbanGear,1,6267.6,6267.6
+ORD-10309,2024-02-24,Mouse,Electronics,South,TechFlow,3,96038.28,288114.84
+ORD-10310,2024-10-13,Plant Pot,Home & Garden,North,GreenHome,4,16195.91,64783.64
+ORD-10311,2024-06-21,Mouse,Electronics,East,UrbanGear,1,40568.69,40568.69
+ORD-10312,2024-06-17,Lamp,Home & Garden,East,TechFlow,3,2057.07,6171.21
+ORD-10313,2024-03-08,Comic,Books,East,GlobalMart,2,276.01,552.02
+ORD-10314,2024-05-01,Sneakers,Clothing,North,GlobalMart,5,1056.98,5284.9
+ORD-10315,2024-05-19,Fiction Novel,Books,North,GlobalMart,6,744.17,4465.02
+ORD-10316,2024-08-18,Cookbook,Books,West,TechFlow,1,1582.11,1582.11
+ORD-10317,2024-11-01,Monitor,Electronics,South,BookWorld,1,62347.71,62347.71
+ORD-10318,2024-11-16,Headphones,Electronics,East,TechFlow,3,15257.5,45772.5
+ORD-10319,2024-12-09,Cookbook,Books,South,TechFlow,6,1919.49,11516.94
+ORD-10320,2024-04-21,Chair,Home & Garden,East,TechFlow,3,7942.98,23828.94
+ORD-10321,2024-11-30,T-Shirt,Clothing,North,UrbanGear,5,2093.82,10469.1
+ORD-10322,2024-10-21,Science Textbook,Books,South,UrbanGear,5,409.44,2047.2
+ORD-10323,2024-08-05,Jeans,Clothing,West,BookWorld,1,4421.01,4421.01
+ORD-10324,2024-02-20,Sneakers,Clothing,South,GlobalMart,4,600.92,2403.68
+ORD-10325,2024-08-18,Cookbook,Books,West,GlobalMart,1,1363.96,1363.96
+ORD-10326,2024-06-24,Lamp,Home & Garden,South,GreenHome,4,4525.21,18100.84
+ORD-10327,2024-11-29,Science Textbook,Books,East,TechFlow,5,1982.23,9911.15
+ORD-10328,2024-02-20,Sneakers,Clothing,South,GreenHome,4,1640.88,6563.52
+ORD-10329,2024-02-25,Comic,Books,North,GreenHome,2,557.42,1114.84
+ORD-10330,2024-04-17,Lamp,Home & Garden,East,GreenHome,4,17525.5,70102.0
+ORD-10331,2024-03-05,Cookbook,Books,South,GreenHome,2,899.42,1798.84
+ORD-10332,2024-12-25,Jacket,Clothing,East,UrbanGear,1,4248.45,4248.45
+ORD-10333,2024-04-18,Mouse,Electronics,North,TechFlow,3,113248.15,339744.45
+ORD-10334,2024-01-29,Hat,Clothing,North,BookWorld,4,4825.72,19302.88
+ORD-10335,2024-12-22,Science Textbook,Books,North,UrbanGear,8,303.52,2428.16
+ORD-10336,2024-06-05,Fiction Novel,Books,North,GreenHome,4,897.36,3589.44
+ORD-10337,2024-01-10,Chair,Home & Garden,South,BookWorld,1,6276.89,6276.89
+ORD-10338,2024-10-21,Chair,Home & Garden,South,GlobalMart,4,2857.71,11430.84
+ORD-10339,2024-09-14,Fiction Novel,Books,South,TechFlow,1,419.44,419.44
+ORD-10340,2024-05-10,Jacket,Clothing,South,BookWorld,4,3078.75,12315.0
+ORD-10341,2024-07-02,Headphones,Electronics,East,TechFlow,1,5203.02,5203.02
+ORD-10342,2024-11-20,Chair,Home & Garden,South,BookWorld,4,14921.72,59686.88
+ORD-10343,2024-01-01,Table,Home & Garden,West,GlobalMart,2,1795.71,3591.42
+ORD-10344,2024-06-17,Plant Pot,Home & Garden,North,BookWorld,1,19495.7,19495.7
+ORD-10345,2024-04-28,Rug,Home & Garden,West,BookWorld,3,9925.53,29776.59
+ORD-10346,2024-06-02,Sneakers,Clothing,East,TechFlow,2,749.84,1499.68
+ORD-10347,2024-06-21,Comic,Books,West,TechFlow,4,1606.83,6427.32
+ORD-10348,2024-03-20,Laptop,Electronics,East,GlobalMart,1,55441.3,55441.3
+ORD-10349,2024-04-21,Mouse,Electronics,North,GreenHome,1,71338.58,71338.58
+ORD-10350,2024-05-01,Jeans,Clothing,West,BookWorld,2,1825.41,3650.82
+ORD-10351,2024-11-10,Hat,Clothing,South,GreenHome,4,3795.93,15183.72
+ORD-10352,2024-12-04,Mouse,Electronics,South,TechFlow,4,77224.46,308897.84
+ORD-10353,2024-08-11,Jacket,Clothing,West,GlobalMart,5,3298.21,16491.05
+ORD-10354,2024-04-18,Hat,Clothing,South,BookWorld,3,1908.16,5724.48
+ORD-10355,2024-03-28,Jacket,Clothing,West,UrbanGear,3,1915.26,5745.78
+ORD-10356,2024-10-29,Sneakers,Clothing,West,GreenHome,4,3958.74,15834.96
+ORD-10357,2024-03-18,T-Shirt,Clothing,North,GlobalMart,2,2512.24,5024.48
+ORD-10358,2024-03-08,Jacket,Clothing,North,UrbanGear,3,4905.03,14715.09
+ORD-10359,2024-04-13,Science Textbook,Books,South,BookWorld,2,1835.83,3671.66
+ORD-10360,2024-09-13,Chair,Home & Garden,West,GreenHome,1,18450.56,18450.56
+ORD-10361,2024-05-08,Jeans,Clothing,North,GreenHome,2,2535.48,5070.96
+ORD-10362,2024-04-26,Cookbook,Books,East,BookWorld,4,1969.31,7877.24
+ORD-10363,2024-01-19,Headphones,Electronics,South,GreenHome,2,14102.05,28204.1
+ORD-10364,2024-01-12,Biography,Books,West,UrbanGear,3,918.43,2755.29
+ORD-10365,2024-05-03,Jacket,Clothing,North,GreenHome,2,806.5,1613.0
+ORD-10366,2024-03-09,Lamp,Home & Garden,South,UrbanGear,3,8921.87,26765.61
+ORD-10367,2024-08-24,Plant Pot,Home & Garden,North,UrbanGear,1,15057.95,15057.95
+ORD-10368,2024-07-12,Mouse,Electronics,West,BookWorld,2,98858.2,197716.4
+ORD-10369,2024-03-13,Comic,Books,East,TechFlow,5,493.64,2468.2
+ORD-10370,2024-10-22,Jacket,Clothing,East,GreenHome,2,4369.92,8739.84
+ORD-10371,2024-04-08,Table,Home & Garden,West,TechFlow,3,17292.36,51877.08
+ORD-10372,2024-04-03,Plant Pot,Home & Garden,South,GlobalMart,1,11302.31,11302.31
+ORD-10373,2024-04-03,Comic,Books,West,BookWorld,5,608.01,3040.05
+ORD-10374,2024-03-20,Plant Pot,Home & Garden,South,TechFlow,1,16868.99,16868.99
+ORD-10375,2024-09-22,Smartphone,Electronics,South,BookWorld,2,90857.77,181715.54
+ORD-10376,2024-07-13,Chair,Home & Garden,South,GlobalMart,2,14356.65,28713.3
+ORD-10377,2024-03-15,Chair,Home & Garden,East,GreenHome,4,14649.57,58598.28
+ORD-10378,2024-06-23,Biography,Books,West,BookWorld,3,234.93,704.79
+ORD-10379,2024-12-20,Jeans,Clothing,East,UrbanGear,6,2497.42,14984.52
+ORD-10380,2024-05-14,Comic,Books,East,GlobalMart,5,1610.73,8053.65
+ORD-10381,2024-01-06,Lamp,Home & Garden,South,UrbanGear,2,17816.95,35633.9
+ORD-10382,2024-02-01,Monitor,Electronics,North,UrbanGear,2,130251.29,260502.58
+ORD-10383,2024-12-08,Fiction Novel,Books,East,GlobalMart,1,1987.24,1987.24
+ORD-10384,2024-10-21,Comic,Books,West,GlobalMart,1,1084.61,1084.61
+ORD-10385,2024-03-31,Rug,Home & Garden,West,GreenHome,3,5918.69,17756.07
+ORD-10386,2024-09-27,Comic,Books,West,GlobalMart,6,1327.88,7967.28
+ORD-10387,2024-07-18,Jeans,Clothing,South,BookWorld,5,1360.74,6803.7
+ORD-10388,2024-06-06,Mouse,Electronics,East,BookWorld,1,46716.75,46716.75
+ORD-10389,2024-10-22,Science Textbook,Books,West,GreenHome,1,333.5,333.5
+ORD-10390,2024-08-28,Comic,Books,South,GlobalMart,1,1778.87,1778.87
+ORD-10391,2024-08-31,Jacket,Clothing,South,GreenHome,3,1427.45,4282.35
+ORD-10392,2024-12-04,Lamp,Home & Garden,North,UrbanGear,3,1111.68,3335.04
+ORD-10393,2024-08-01,Cookbook,Books,West,GlobalMart,5,1468.11,7340.55
+ORD-10394,2024-05-02,Rug,Home & Garden,South,GlobalMart,3,11397.52,34192.56
+ORD-10395,2024-01-13,Plant Pot,Home & Garden,East,GreenHome,4,10988.92,43955.68
+ORD-10396,2024-08-17,T-Shirt,Clothing,North,BookWorld,4,3377.76,13511.04
+ORD-10397,2024-10-28,Laptop,Electronics,North,UrbanGear,3,36516.3,109548.9
+ORD-10398,2024-06-23,Monitor,Electronics,North,GreenHome,1,73486.52,73486.52
+ORD-10399,2024-08-15,Mouse,Electronics,East,GlobalMart,2,49463.34,98926.68
+ORD-10400,2024-04-24,Mouse,Electronics,South,BookWorld,1,95809.61,95809.61
+ORD-10401,2024-02-11,Headphones,Electronics,East,GlobalMart,1,10048.26,10048.26
+ORD-10402,2024-05-31,Jeans,Clothing,West,BookWorld,5,1271.26,6356.3
+ORD-10403,2024-01-15,Monitor,Electronics,West,TechFlow,2,80388.7,160777.4
+ORD-10404,2024-02-28,Science Textbook,Books,West,GreenHome,1,963.09,963.09
+ORD-10405,2024-11-26,Comic,Books,East,GlobalMart,4,1556.53,6226.12
+ORD-10406,2024-04-28,Plant Pot,Home & Garden,South,GreenHome,4,18423.26,73693.04
+ORD-10407,2024-11-22,Headphones,Electronics,South,GreenHome,2,75052.18,150104.36
+ORD-10408,2024-07-29,Table,Home & Garden,North,GreenHome,4,17425.76,69703.04
+ORD-10409,2024-05-08,Sneakers,Clothing,South,GreenHome,5,1239.79,6198.95
+ORD-10410,2024-09-22,Table,Home & Garden,East,GlobalMart,3,10793.79,32381.37
+ORD-10411,2024-01-13,Smartphone,Electronics,North,GreenHome,2,122444.39,244888.78
+ORD-10412,2024-03-19,Mouse,Electronics,North,GlobalMart,2,49943.73,99887.46
+ORD-10413,2024-02-09,T-Shirt,Clothing,East,GreenHome,1,1133.91,1133.91
+ORD-10414,2024-06-04,Lamp,Home & Garden,West,TechFlow,4,10541.2,42164.8
+ORD-10415,2024-06-13,Jeans,Clothing,West,BookWorld,3,2657.79,7973.37
+ORD-10416,2024-09-29,Hat,Clothing,North,UrbanGear,4,1677.42,6709.68
+ORD-10417,2024-10-26,Biography,Books,South,BookWorld,6,1202.56,7215.36
+ORD-10418,2024-07-28,Plant Pot,Home & Garden,South,UrbanGear,4,2098.32,8393.28
+ORD-10419,2024-02-01,Cookbook,Books,South,UrbanGear,5,352.9,1764.5
+ORD-10420,2024-08-20,T-Shirt,Clothing,South,UrbanGear,2,1080.93,2161.86
+ORD-10421,2024-10-20,Hat,Clothing,South,TechFlow,3,3151.04,9453.12
+ORD-10422,2024-07-01,Fiction Novel,Books,North,UrbanGear,5,1292.99,6464.95
+ORD-10423,2024-04-13,Laptop,Electronics,North,UrbanGear,2,65071.7,130143.4
+ORD-10424,2024-01-05,Biography,Books,West,GlobalMart,1,1619.28,1619.28
+ORD-10425,2024-11-22,Smartphone,Electronics,West,GlobalMart,1,121651.69,121651.69
+ORD-10426,2024-01-25,Comic,Books,South,GreenHome,5,1964.15,9820.75
+ORD-10427,2024-02-19,Laptop,Electronics,North,TechFlow,2,10548.29,21096.58
+ORD-10428,2024-05-05,Fiction Novel,Books,West,BookWorld,5,1593.12,7965.6
+ORD-10429,2024-05-22,Rug,Home & Garden,West,BookWorld,2,17785.02,35570.04
+ORD-10430,2024-07-23,Jacket,Clothing,North,GreenHome,4,522.4,2089.6
+ORD-10431,2024-05-09,Sneakers,Clothing,West,GlobalMart,2,1566.62,3133.24
+ORD-10432,2024-01-06,Science Textbook,Books,East,GlobalMart,5,843.78,4218.9
+ORD-10433,2024-02-01,Monitor,Electronics,West,BookWorld,3,117005.81,351017.43
+ORD-10434,2024-10-29,Biography,Books,East,GlobalMart,4,1277.82,5111.28
+ORD-10435,2024-05-17,Fiction Novel,Books,West,TechFlow,5,1520.44,7602.2
+ORD-10436,2024-12-28,Chair,Home & Garden,North,UrbanGear,2,19115.52,38231.04
+ORD-10437,2024-02-07,Mouse,Electronics,West,GreenHome,1,118255.38,118255.38
+ORD-10438,2024-09-30,Cookbook,Books,North,BookWorld,5,305.18,1525.9
+ORD-10439,2024-03-27,T-Shirt,Clothing,West,BookWorld,3,890.1,2670.3
+ORD-10440,2024-07-05,Laptop,Electronics,North,TechFlow,2,66767.26,133534.52
+ORD-10441,2024-03-24,Chair,Home & Garden,West,UrbanGear,1,6261.53,6261.53
+ORD-10442,2024-02-11,Biography,Books,South,BookWorld,3,1416.21,4248.63
+ORD-10443,2024-05-22,Monitor,Electronics,West,BookWorld,1,113839.99,113839.99
+ORD-10444,2024-12-03,Biography,Books,South,UrbanGear,2,386.3,772.6
+ORD-10445,2024-12-30,Chair,Home & Garden,South,BookWorld,2,4917.93,9835.86
+ORD-10446,2024-06-10,Chair,Home & Garden,East,BookWorld,2,10934.01,21868.02
+ORD-10447,2024-12-25,Cookbook,Books,West,GlobalMart,7,1027.43,7192.01
+ORD-10448,2024-02-09,Monitor,Electronics,East,GlobalMart,1,126893.95,126893.95
+ORD-10449,2024-08-02,Fiction Novel,Books,South,GreenHome,3,1918.31,5754.93
+ORD-10450,2024-05-09,Smartphone,Electronics,East,TechFlow,1,11409.49,11409.49
+ORD-10451,2024-12-20,Mouse,Electronics,South,GreenHome,2,131928.32,263856.64
+ORD-10452,2024-10-20,Monitor,Electronics,West,GreenHome,2,50298.34,100596.68
+ORD-10453,2024-11-28,Jacket,Clothing,East,BookWorld,7,4391.01,30737.07
+ORD-10454,2024-07-04,Comic,Books,West,GlobalMart,3,984.16,2952.48
+ORD-10455,2024-12-17,Table,Home & Garden,North,GlobalMart,4,14759.07,59036.28
+ORD-10456,2024-07-25,Monitor,Electronics,North,TechFlow,3,114835.56,344506.68
+ORD-10457,2024-08-01,Cookbook,Books,West,UrbanGear,1,853.6,853.6
+ORD-10458,2024-03-31,Sneakers,Clothing,East,BookWorld,4,1455.91,5823.64
+ORD-10459,2024-06-18,Fiction Novel,Books,East,BookWorld,6,539.62,3237.72
+ORD-10460,2024-12-15,Fiction Novel,Books,North,UrbanGear,3,908.83,2726.49
+ORD-10461,2024-07-07,Hat,Clothing,South,GreenHome,5,4423.64,22118.2
+ORD-10462,2024-07-06,Headphones,Electronics,East,GreenHome,3,32323.43,96970.29
+ORD-10463,2024-10-15,Table,Home & Garden,East,UrbanGear,2,19260.27,38520.54
+ORD-10464,2024-06-06,Jeans,Clothing,East,TechFlow,1,1874.1,1874.1
+ORD-10465,2024-01-13,Hat,Clothing,North,GreenHome,3,1068.27,3204.81
+ORD-10466,2024-11-18,Rug,Home & Garden,East,BookWorld,4,12329.58,49318.32
+ORD-10467,2024-07-05,Laptop,Electronics,North,GlobalMart,2,39562.01,79124.02
+ORD-10468,2024-12-31,Headphones,Electronics,North,TechFlow,2,12332.86,24665.72
+ORD-10469,2024-05-14,Jacket,Clothing,West,BookWorld,4,1721.77,6887.08
+ORD-10470,2024-10-24,Smartphone,Electronics,South,GlobalMart,3,149247.49,447742.47
+ORD-10471,2024-08-26,Smartphone,Electronics,South,GreenHome,1,98484.62,98484.62
+ORD-10472,2024-04-14,Science Textbook,Books,West,GreenHome,4,1743.92,6975.68
+ORD-10473,2024-01-08,Headphones,Electronics,West,BookWorld,1,62920.51,62920.51
+ORD-10474,2024-04-18,Biography,Books,East,UrbanGear,4,1332.34,5329.36
+ORD-10475,2024-12-13,Cookbook,Books,South,UrbanGear,2,1830.34,3660.68
+ORD-10476,2024-07-25,Rug,Home & Garden,East,GlobalMart,4,17659.74,70638.96
+ORD-10477,2024-04-18,Lamp,Home & Garden,East,GreenHome,3,14819.53,44458.59
+ORD-10478,2024-06-29,Jacket,Clothing,East,GlobalMart,3,729.47,2188.41
+ORD-10479,2024-08-26,Sneakers,Clothing,North,GlobalMart,1,3779.66,3779.66
+ORD-10480,2024-12-12,Chair,Home & Garden,East,GreenHome,5,3622.96,18114.8
+ORD-10481,2024-09-23,Cookbook,Books,West,GlobalMart,1,780.27,780.27
+ORD-10482,2024-12-09,Laptop,Electronics,North,GlobalMart,3,148038.96,444116.88
+ORD-10483,2024-07-04,Smartphone,Electronics,West,TechFlow,3,30980.7,92942.1
+ORD-10484,2024-07-07,Lamp,Home & Garden,East,BookWorld,1,9299.23,9299.23
+ORD-10485,2024-02-03,Mouse,Electronics,East,TechFlow,3,117773.79,353321.37
+ORD-10486,2024-12-17,Laptop,Electronics,East,UrbanGear,4,11682.89,46731.56
+ORD-10487,2024-02-12,Fiction Novel,Books,South,BookWorld,3,206.45,619.35
+ORD-10488,2024-01-28,Sneakers,Clothing,South,BookWorld,3,1052.77,3158.31
+ORD-10489,2024-04-26,Jacket,Clothing,South,BookWorld,3,3517.44,10552.32
+ORD-10490,2024-02-25,Chair,Home & Garden,South,UrbanGear,2,9476.27,18952.54
+ORD-10491,2024-05-11,Table,Home & Garden,West,GlobalMart,1,6774.88,6774.88
+ORD-10492,2024-11-18,Smartphone,Electronics,North,TechFlow,1,94918.92,94918.92
+ORD-10493,2024-07-04,Sneakers,Clothing,North,GlobalMart,3,1475.88,4427.64
+ORD-10494,2024-06-20,Chair,Home & Garden,West,GlobalMart,1,14903.43,14903.43
+ORD-10495,2024-01-07,Headphones,Electronics,East,UrbanGear,1,88074.64,88074.64
+ORD-10496,2024-12-19,Sneakers,Clothing,South,GreenHome,6,2243.35,13460.1
+ORD-10497,2024-08-01,Rug,Home & Garden,West,GreenHome,2,10297.1,20594.2
+ORD-10498,2024-04-01,Laptop,Electronics,West,GreenHome,3,50698.28,152094.84
+ORD-10499,2024-09-20,Jeans,Clothing,North,BookWorld,1,2742.98,2742.98
+ORD-10500,2024-02-22,Sneakers,Clothing,North,GlobalMart,4,1726.51,6906.04
+ORD-10501,2024-05-31,Table,Home & Garden,West,UrbanGear,3,10520.84,31562.52
+ORD-10502,2024-01-23,Table,Home & Garden,West,UrbanGear,3,15171.83,45515.49
+ORD-10503,2024-06-08,Table,Home & Garden,West,GlobalMart,1,8805.12,8805.12
+ORD-10504,2024-08-07,Hat,Clothing,West,BookWorld,4,2366.59,9466.36
+ORD-10505,2024-03-28,Headphones,Electronics,South,BookWorld,3,14730.08,44190.24
+ORD-10506,2024-11-13,Smartphone,Electronics,South,GlobalMart,1,90295.35,90295.35
+ORD-10507,2024-11-21,Jeans,Clothing,East,UrbanGear,2,1126.61,2253.22
+ORD-10508,2024-02-19,T-Shirt,Clothing,East,GlobalMart,1,1018.84,1018.84
+ORD-10509,2024-05-17,Fiction Novel,Books,East,UrbanGear,3,1348.76,4046.28
+ORD-10510,2024-03-08,Chair,Home & Garden,South,BookWorld,3,13764.81,41294.43
+ORD-10511,2024-05-06,Jacket,Clothing,East,BookWorld,3,1683.56,5050.68
+ORD-10512,2024-12-19,Jeans,Clothing,South,UrbanGear,4,1568.63,6274.52
+ORD-10513,2024-01-01,T-Shirt,Clothing,East,UrbanGear,5,2082.18,10410.9
+ORD-10514,2024-03-03,Chair,Home & Garden,East,BookWorld,3,18842.06,56526.18
+ORD-10515,2024-04-06,Jacket,Clothing,West,TechFlow,2,3461.6,6923.2
+ORD-10516,2024-06-22,Rug,Home & Garden,South,GlobalMart,2,16476.16,32952.32
+ORD-10517,2024-08-29,Comic,Books,West,BookWorld,2,1893.6,3787.2
+ORD-10518,2024-09-15,Monitor,Electronics,East,TechFlow,1,74090.9,74090.9
+ORD-10519,2024-08-11,Comic,Books,North,GlobalMart,3,332.63,997.89
+ORD-10520,2024-05-08,Chair,Home & Garden,West,GlobalMart,2,11600.33,23200.66
+ORD-10521,2024-02-17,Rug,Home & Garden,North,BookWorld,4,16193.75,64775.0
+ORD-10522,2024-12-01,Monitor,Electronics,South,GlobalMart,3,88559.91,265679.73
+ORD-10523,2024-05-18,Hat,Clothing,East,UrbanGear,2,1239.84,2479.68
+ORD-10524,2024-04-01,Fiction Novel,Books,East,UrbanGear,4,918.23,3672.92
+ORD-10525,2024-05-18,Mouse,Electronics,West,GlobalMart,1,33924.47,33924.47
+ORD-10526,2024-11-30,Jacket,Clothing,East,BookWorld,4,1120.71,4482.84
+ORD-10527,2024-07-04,Sneakers,Clothing,West,BookWorld,2,1649.43,3298.86
+ORD-10528,2024-03-07,Biography,Books,South,GreenHome,1,1128.73,1128.73
+ORD-10529,2024-12-06,Jacket,Clothing,North,GlobalMart,2,3464.01,6928.02
+ORD-10530,2024-12-29,Rug,Home & Garden,East,UrbanGear,3,10800.31,32400.93
+ORD-10531,2024-10-06,Rug,Home & Garden,West,GreenHome,2,3324.89,6649.78
+ORD-10532,2024-07-15,Rug,Home & Garden,South,GlobalMart,2,8120.57,16241.14
+ORD-10533,2024-04-28,Rug,Home & Garden,South,BookWorld,1,8526.08,8526.08
+ORD-10534,2024-01-04,Mouse,Electronics,South,GreenHome,3,7309.73,21929.19
+ORD-10535,2024-09-29,Sneakers,Clothing,North,GreenHome,2,1172.35,2344.7
+ORD-10536,2024-03-26,Mouse,Electronics,South,GlobalMart,1,49648.53,49648.53
+ORD-10537,2024-08-12,Biography,Books,North,BookWorld,4,431.62,1726.48
+ORD-10538,2024-03-25,Hat,Clothing,South,GreenHome,1,703.39,703.39
+ORD-10539,2024-04-23,Biography,Books,North,UrbanGear,1,622.46,622.46
+ORD-10540,2024-05-27,Monitor,Electronics,North,GlobalMart,1,22393.51,22393.51
+ORD-10541,2024-07-03,Lamp,Home & Garden,West,TechFlow,1,2445.03,2445.03
+ORD-10542,2024-01-08,Biography,Books,West,TechFlow,3,683.8,2051.4
+ORD-10543,2024-12-31,Fiction Novel,Books,North,TechFlow,7,209.76,1468.32
+ORD-10544,2024-08-31,Smartphone,Electronics,North,GreenHome,3,63504.74,190514.22
+ORD-10545,2024-07-01,Lamp,Home & Garden,East,GlobalMart,4,2013.26,8053.04
+ORD-10546,2024-05-06,Table,Home & Garden,South,BookWorld,3,13479.43,40438.29
+ORD-10547,2024-07-16,Comic,Books,North,BookWorld,3,1373.73,4121.19
+ORD-10548,2024-02-10,Sneakers,Clothing,South,GlobalMart,5,2525.61,12628.05
+ORD-10549,2024-05-10,Cookbook,Books,South,GlobalMart,1,1995.26,1995.26
+ORD-10550,2024-11-24,Monitor,Electronics,South,GlobalMart,5,11358.37,56791.85
+ORD-10551,2024-01-30,Smartphone,Electronics,East,GlobalMart,2,46831.82,93663.64
+ORD-10552,2024-02-14,Hat,Clothing,South,BookWorld,2,1775.26,3550.52
+ORD-10553,2024-07-18,Mouse,Electronics,North,UrbanGear,1,96159.35,96159.35
+ORD-10554,2024-09-24,Science Textbook,Books,East,UrbanGear,1,484.67,484.67
+ORD-10555,2024-02-05,Rug,Home & Garden,East,BookWorld,4,13102.84,52411.36
+ORD-10556,2024-06-24,Lamp,Home & Garden,North,GreenHome,3,19978.58,59935.74
+ORD-10557,2024-11-09,Mouse,Electronics,West,TechFlow,1,20626.39,20626.39
+ORD-10558,2024-07-12,Hat,Clothing,South,TechFlow,4,1789.4,7157.6
+ORD-10559,2024-08-07,Chair,Home & Garden,North,BookWorld,1,10040.16,10040.16
+ORD-10560,2024-01-10,Laptop,Electronics,East,UrbanGear,2,49222.31,98444.62
+ORD-10561,2024-08-28,Sneakers,Clothing,South,GreenHome,5,2555.5,12777.5
+ORD-10562,2024-11-12,Lamp,Home & Garden,North,BookWorld,3,8641.44,25924.32
+ORD-10563,2024-05-07,Science Textbook,Books,West,UrbanGear,1,420.14,420.14
+ORD-10564,2024-04-20,Jacket,Clothing,West,GlobalMart,1,4600.47,4600.47
+ORD-10565,2024-10-22,Jacket,Clothing,North,UrbanGear,2,4536.4,9072.8
+ORD-10566,2024-12-05,Fiction Novel,Books,South,TechFlow,1,1913.26,1913.26
+ORD-10567,2024-07-31,Cookbook,Books,South,GreenHome,5,1042.54,5212.7
+ORD-10568,2024-09-09,Biography,Books,East,BookWorld,3,1229.79,3689.37
+ORD-10569,2024-05-18,Biography,Books,North,BookWorld,5,1853.29,9266.45
+ORD-10570,2024-12-24,Rug,Home & Garden,South,GlobalMart,2,19113.14,38226.28
+ORD-10571,2024-04-30,Lamp,Home & Garden,South,TechFlow,4,17478.33,69913.32
+ORD-10572,2024-05-13,Rug,Home & Garden,South,GreenHome,2,17080.57,34161.14
+ORD-10573,2024-07-06,Sneakers,Clothing,East,GlobalMart,3,2040.23,6120.69
+ORD-10574,2024-05-31,Rug,Home & Garden,East,UrbanGear,1,7512.8,7512.8
+ORD-10575,2024-06-11,Science Textbook,Books,East,TechFlow,6,999.38,5996.28
+ORD-10576,2024-08-09,Table,Home & Garden,West,TechFlow,4,8233.11,32932.44
+ORD-10577,2024-11-08,Table,Home & Garden,West,TechFlow,4,2305.71,9222.84
+ORD-10578,2024-12-25,Table,Home & Garden,North,TechFlow,4,9837.05,39348.2
+ORD-10579,2024-12-22,Jacket,Clothing,North,TechFlow,4,2886.75,11547.0
+ORD-10580,2024-09-17,Biography,Books,East,GreenHome,1,214.87,214.87
+ORD-10581,2024-02-25,Lamp,Home & Garden,North,TechFlow,2,15132.81,30265.62
+ORD-10582,2024-05-29,Science Textbook,Books,South,TechFlow,4,1877.52,7510.08
+ORD-10583,2024-11-07,T-Shirt,Clothing,East,UrbanGear,4,3431.87,13727.48
+ORD-10584,2024-01-04,Lamp,Home & Garden,East,GlobalMart,2,7604.18,15208.36
+ORD-10585,2024-06-25,Chair,Home & Garden,East,BookWorld,2,18166.75,36333.5
+ORD-10586,2024-02-21,T-Shirt,Clothing,East,BookWorld,5,2894.22,14471.1
+ORD-10587,2024-06-06,Table,Home & Garden,North,GreenHome,2,15975.46,31950.92
+ORD-10588,2024-05-13,Sneakers,Clothing,East,TechFlow,1,2328.95,2328.95
+ORD-10589,2024-01-01,Laptop,Electronics,South,TechFlow,3,16181.18,48543.54
+ORD-10590,2024-03-25,T-Shirt,Clothing,East,UrbanGear,5,4476.32,22381.6
+ORD-10591,2024-10-19,Comic,Books,West,GreenHome,4,247.18,988.72
+ORD-10592,2024-11-13,Jacket,Clothing,North,GlobalMart,3,2482.32,7446.96
+ORD-10593,2024-11-24,Table,Home & Garden,East,GlobalMart,1,8004.46,8004.46
+ORD-10594,2024-10-29,Hat,Clothing,South,GlobalMart,5,4132.26,20661.3
+ORD-10595,2024-03-11,Biography,Books,East,GreenHome,6,1992.74,11956.44
+ORD-10596,2024-11-02,T-Shirt,Clothing,North,TechFlow,4,1013.39,4053.56
+ORD-10597,2024-03-28,Plant Pot,Home & Garden,South,GlobalMart,1,4344.89,4344.89
+ORD-10598,2024-05-06,Rug,Home & Garden,South,TechFlow,3,18834.03,56502.09
+ORD-10599,2024-12-27,Fiction Novel,Books,East,GlobalMart,4,1888.77,7555.08
+ORD-10600,2024-12-22,Laptop,Electronics,West,GlobalMart,5,111041.37,555206.85
+ORD-10601,2024-09-15,Hat,Clothing,South,GreenHome,4,1745.6,6982.4
+ORD-10602,2024-01-18,Science Textbook,Books,North,UrbanGear,4,461.44,1845.76
+ORD-10603,2024-07-11,Monitor,Electronics,North,TechFlow,2,90239.4,180478.8
+ORD-10604,2024-07-29,Smartphone,Electronics,East,UrbanGear,1,85102.81,85102.81
+ORD-10605,2024-11-25,Science Textbook,Books,South,GreenHome,5,1993.53,9967.65
+ORD-10606,2024-08-24,Mouse,Electronics,North,BookWorld,2,42989.68,85979.36
+ORD-10607,2024-10-18,Laptop,Electronics,South,BookWorld,2,95838.64,191677.28
+ORD-10608,2024-08-24,Chair,Home & Garden,North,UrbanGear,3,12139.93,36419.79
+ORD-10609,2024-03-05,Sneakers,Clothing,North,UrbanGear,5,4837.82,24189.1
+ORD-10610,2024-02-04,Monitor,Electronics,West,BookWorld,3,58446.19,175338.57
+ORD-10611,2024-11-02,Headphones,Electronics,South,TechFlow,4,106156.88,424627.52
+ORD-10612,2024-07-12,Laptop,Electronics,West,UrbanGear,3,87880.97,263642.91
+ORD-10613,2024-06-01,Comic,Books,East,BookWorld,5,783.17,3915.85
+ORD-10614,2024-03-15,Biography,Books,West,GlobalMart,2,770.02,1540.04
+ORD-10615,2024-04-02,Headphones,Electronics,West,GlobalMart,1,21911.08,21911.08
+ORD-10616,2024-02-16,Monitor,Electronics,West,GreenHome,3,61304.67,183914.01
+ORD-10617,2024-12-09,Cookbook,Books,North,GlobalMart,5,968.54,4842.7
+ORD-10618,2024-11-26,Rug,Home & Garden,North,BookWorld,3,1643.96,4931.88
+ORD-10619,2024-07-09,Monitor,Electronics,East,TechFlow,3,60098.2,180294.6
+ORD-10620,2024-08-25,Science Textbook,Books,West,GlobalMart,5,1972.37,9861.85
+ORD-10621,2024-03-12,Hat,Clothing,West,TechFlow,4,2190.63,8762.52
+ORD-10622,2024-04-01,Hat,Clothing,East,BookWorld,3,3762.73,11288.19
+ORD-10623,2024-07-12,Comic,Books,North,TechFlow,3,1709.29,5127.87
+ORD-10624,2024-04-06,Monitor,Electronics,West,UrbanGear,1,148125.05,148125.05
+ORD-10625,2024-10-08,Sneakers,Clothing,North,GreenHome,4,2647.11,10588.44
+ORD-10626,2024-07-02,Sneakers,Clothing,South,UrbanGear,5,2983.31,14916.55
+ORD-10627,2024-04-11,Hat,Clothing,North,BookWorld,2,3024.39,6048.78
+ORD-10628,2024-08-31,Monitor,Electronics,North,TechFlow,1,87922.87,87922.87
+ORD-10629,2024-10-27,Monitor,Electronics,South,GreenHome,3,92311.96,276935.88
+ORD-10630,2024-02-06,Chair,Home & Garden,West,GlobalMart,4,1539.51,6158.04
+ORD-10631,2024-09-28,Mouse,Electronics,West,TechFlow,3,93802.63,281407.89
+ORD-10632,2024-03-21,Rug,Home & Garden,West,TechFlow,1,3054.6,3054.6
+ORD-10633,2024-08-31,Rug,Home & Garden,North,TechFlow,1,1277.94,1277.94
+ORD-10634,2024-10-29,Hat,Clothing,West,TechFlow,3,3326.78,9980.34
+ORD-10635,2024-01-16,Mouse,Electronics,South,BookWorld,2,124535.9,249071.8
+ORD-10636,2024-08-03,Jeans,Clothing,East,BookWorld,1,3461.98,3461.98
+ORD-10637,2024-07-31,T-Shirt,Clothing,North,UrbanGear,4,1092.53,4370.12
+ORD-10638,2024-04-30,Monitor,Electronics,East,UrbanGear,3,83773.69,251321.07
+ORD-10639,2024-04-27,Fiction Novel,Books,North,GreenHome,2,1599.84,3199.68
+ORD-10640,2024-06-30,Lamp,Home & Garden,West,GreenHome,2,17169.45,34338.9
+ORD-10641,2024-12-09,Science Textbook,Books,North,GlobalMart,5,1972.09,9860.45
+ORD-10642,2024-01-16,Rug,Home & Garden,North,GreenHome,4,14979.6,59918.4
+ORD-10643,2024-03-29,Cookbook,Books,East,UrbanGear,1,271.33,271.33
+ORD-10644,2024-01-27,Chair,Home & Garden,East,GlobalMart,2,18320.55,36641.1
+ORD-10645,2024-10-19,Mouse,Electronics,South,GlobalMart,2,120069.2,240138.4
+ORD-10646,2024-11-13,Mouse,Electronics,North,BookWorld,2,17138.09,34276.18
+ORD-10647,2024-01-30,Mouse,Electronics,North,UrbanGear,2,30567.28,61134.56
+ORD-10648,2024-07-05,Biography,Books,North,GreenHome,3,1750.12,5250.36
+ORD-10649,2024-12-06,Mouse,Electronics,West,GlobalMart,5,110514.35,552571.75
+ORD-10650,2024-02-02,Smartphone,Electronics,West,GreenHome,1,128178.19,128178.19
+ORD-10651,2024-01-15,Headphones,Electronics,South,TechFlow,2,16408.13,32816.26
+ORD-10652,2024-05-01,Laptop,Electronics,North,UrbanGear,2,94375.76,188751.52
+ORD-10653,2024-03-12,Cookbook,Books,East,BookWorld,1,411.97,411.97
+ORD-10654,2024-10-29,Headphones,Electronics,East,UrbanGear,1,85440.76,85440.76
+ORD-10655,2024-08-18,Science Textbook,Books,South,GlobalMart,5,203.65,1018.25
+ORD-10656,2024-01-09,Plant Pot,Home & Garden,East,UrbanGear,4,17498.85,69995.4
+ORD-10657,2024-06-12,Plant Pot,Home & Garden,East,BookWorld,3,8627.42,25882.26
+ORD-10658,2024-06-21,Biography,Books,North,GreenHome,4,1222.67,4890.68
+ORD-10659,2024-11-21,Science Textbook,Books,North,TechFlow,6,515.57,3093.42
+ORD-10660,2024-06-17,Cookbook,Books,West,GreenHome,1,1170.79,1170.79
+ORD-10661,2024-06-02,Laptop,Electronics,East,UrbanGear,1,87955.73,87955.73
+ORD-10662,2024-09-06,Table,Home & Garden,West,UrbanGear,3,16309.42,48928.26
+ORD-10663,2024-03-25,Jeans,Clothing,East,BookWorld,1,1600.5,1600.5
+ORD-10664,2024-05-04,Hat,Clothing,North,TechFlow,2,1980.96,3961.92
+ORD-10665,2024-04-20,Smartphone,Electronics,South,TechFlow,2,109617.19,219234.38
+ORD-10666,2024-09-20,Jeans,Clothing,South,GlobalMart,3,3798.03,11394.09
+ORD-10667,2024-03-16,Biography,Books,North,BookWorld,2,447.77,895.54
+ORD-10668,2024-12-29,Table,Home & Garden,North,GlobalMart,3,18251.3,54753.9
+ORD-10669,2024-05-19,Chair,Home & Garden,East,GlobalMart,4,10728.84,42915.36
+ORD-10670,2024-03-27,Jeans,Clothing,South,GreenHome,2,3656.58,7313.16
+ORD-10671,2024-06-24,Rug,Home & Garden,West,GlobalMart,3,15720.28,47160.84
+ORD-10672,2024-04-14,Sneakers,Clothing,North,TechFlow,4,2916.64,11666.56
+ORD-10673,2024-12-05,Table,Home & Garden,East,GlobalMart,3,17024.39,51073.17
+ORD-10674,2024-09-28,Jeans,Clothing,East,TechFlow,1,956.87,956.87
+ORD-10675,2024-02-13,Mouse,Electronics,East,GlobalMart,3,144080.6,432241.8
+ORD-10676,2024-04-05,Comic,Books,South,TechFlow,4,591.02,2364.08
+ORD-10677,2024-08-17,Science Textbook,Books,North,UrbanGear,2,291.7,583.4
+ORD-10678,2024-08-27,Lamp,Home & Garden,North,GlobalMart,4,4145.69,16582.76
+ORD-10679,2024-02-10,Jeans,Clothing,West,BookWorld,2,4270.56,8541.12
+ORD-10680,2024-05-03,Hat,Clothing,East,TechFlow,4,1903.39,7613.56
+ORD-10681,2024-12-19,Plant Pot,Home & Garden,West,BookWorld,2,7821.68,15643.36
+ORD-10682,2024-09-10,Sneakers,Clothing,South,TechFlow,4,2741.94,10967.76
+ORD-10683,2024-03-14,Cookbook,Books,North,TechFlow,6,692.67,4156.02
+ORD-10684,2024-04-12,Mouse,Electronics,East,TechFlow,1,83356.4,83356.4
+ORD-10685,2024-03-19,Table,Home & Garden,North,UrbanGear,3,19147.25,57441.75
+ORD-10686,2024-09-27,Cookbook,Books,West,GlobalMart,1,1722.56,1722.56
+ORD-10687,2024-10-24,Table,Home & Garden,East,TechFlow,2,13763.84,27527.68
+ORD-10688,2024-04-11,Hat,Clothing,South,TechFlow,4,2323.42,9293.68
+ORD-10689,2024-04-22,Mouse,Electronics,West,TechFlow,2,116749.94,233499.88
+ORD-10690,2024-01-02,Headphones,Electronics,South,TechFlow,3,63440.52,190321.56
+ORD-10691,2024-03-20,T-Shirt,Clothing,West,TechFlow,2,3843.62,7687.24
+ORD-10692,2024-04-03,Table,Home & Garden,South,GreenHome,2,19321.78,38643.56
+ORD-10693,2024-02-24,Smartphone,Electronics,South,GlobalMart,3,17029.58,51088.74
+ORD-10694,2024-12-14,Smartphone,Electronics,West,BookWorld,1,88403.73,88403.73
+ORD-10695,2024-05-29,Lamp,Home & Garden,East,TechFlow,4,4478.15,17912.6
+ORD-10696,2024-03-24,Headphones,Electronics,South,UrbanGear,3,80215.31,240645.93
+ORD-10697,2024-01-19,Laptop,Electronics,South,UrbanGear,1,38608.41,38608.41
+ORD-10698,2024-06-25,Smartphone,Electronics,South,TechFlow,2,97507.64,195015.28
+ORD-10699,2024-10-17,T-Shirt,Clothing,West,BookWorld,1,3316.37,3316.37
+ORD-10700,2024-06-19,Lamp,Home & Garden,South,TechFlow,2,7266.74,14533.48
+ORD-10701,2024-02-06,Jacket,Clothing,West,TechFlow,2,2727.58,5455.16
+ORD-10702,2024-07-30,Mouse,Electronics,West,UrbanGear,3,88462.16,265386.48
+ORD-10703,2024-03-16,Plant Pot,Home & Garden,South,BookWorld,2,8518.58,17037.16
+ORD-10704,2024-02-27,Smartphone,Electronics,East,BookWorld,1,83014.13,83014.13
+ORD-10705,2024-03-28,Cookbook,Books,North,TechFlow,1,1863.76,1863.76
+ORD-10706,2024-12-08,Lamp,Home & Garden,South,GlobalMart,4,10943.98,43775.92
+ORD-10707,2024-01-31,Laptop,Electronics,West,GreenHome,2,107634.03,215268.06
+ORD-10708,2024-06-22,Monitor,Electronics,North,GreenHome,2,109345.8,218691.6
+ORD-10709,2024-06-24,Hat,Clothing,South,BookWorld,2,1213.86,2427.72
+ORD-10710,2024-02-09,Rug,Home & Garden,North,TechFlow,2,16846.99,33693.98
+ORD-10711,2024-12-07,Science Textbook,Books,North,TechFlow,5,1203.44,6017.2
+ORD-10712,2024-06-10,Jeans,Clothing,North,GlobalMart,1,3466.6,3466.6
+ORD-10713,2024-02-14,Lamp,Home & Garden,South,UrbanGear,1,2408.3,2408.3
+ORD-10714,2024-11-24,T-Shirt,Clothing,North,GreenHome,4,2212.27,8849.08
+ORD-10715,2024-04-29,Sneakers,Clothing,East,GlobalMart,3,3320.67,9962.01
+ORD-10716,2024-12-24,Table,Home & Garden,North,GreenHome,3,8560.27,25680.81
+ORD-10717,2024-01-06,T-Shirt,Clothing,West,GlobalMart,2,1623.44,3246.88
+ORD-10718,2024-10-26,Table,Home & Garden,South,TechFlow,4,7491.91,29967.64
+ORD-10719,2024-10-04,Fiction Novel,Books,East,TechFlow,5,1269.08,6345.4
+ORD-10720,2024-03-21,Science Textbook,Books,South,GreenHome,4,234.6,938.4
+ORD-10721,2024-06-28,Smartphone,Electronics,North,UrbanGear,1,146181.2,146181.2
+ORD-10722,2024-02-23,T-Shirt,Clothing,West,TechFlow,2,1247.3,2494.6
+ORD-10723,2024-02-02,Sneakers,Clothing,South,UrbanGear,1,2798.26,2798.26
+ORD-10724,2024-09-11,Jacket,Clothing,East,TechFlow,3,2528.93,7586.79
+ORD-10725,2024-01-20,Cookbook,Books,East,UrbanGear,3,435.06,1305.18
+ORD-10726,2024-10-26,Biography,Books,East,TechFlow,1,1985.26,1985.26
+ORD-10727,2024-07-25,Jeans,Clothing,West,BookWorld,2,3115.3,6230.6
+ORD-10728,2024-05-17,Hat,Clothing,North,GlobalMart,1,751.7,751.7
+ORD-10729,2024-03-25,Lamp,Home & Garden,North,BookWorld,1,9730.47,9730.47
+ORD-10730,2024-01-17,Chair,Home & Garden,East,TechFlow,2,5587.68,11175.36
+ORD-10731,2024-01-02,Sneakers,Clothing,South,GlobalMart,1,2572.97,2572.97
+ORD-10732,2024-11-20,Chair,Home & Garden,West,UrbanGear,3,5805.49,17416.47
+ORD-10733,2024-10-09,Hat,Clothing,East,UrbanGear,2,2131.27,4262.54
+ORD-10734,2024-02-25,T-Shirt,Clothing,West,BookWorld,5,1879.58,9397.9
+ORD-10735,2024-12-19,T-Shirt,Clothing,West,GreenHome,1,4604.74,4604.74
+ORD-10736,2024-04-01,Headphones,Electronics,East,UrbanGear,2,147082.34,294164.68
+ORD-10737,2024-08-22,Smartphone,Electronics,West,GreenHome,1,38931.53,38931.53
+ORD-10738,2024-04-20,Smartphone,Electronics,West,GlobalMart,2,70880.7,141761.4
+ORD-10739,2024-08-14,Laptop,Electronics,South,GlobalMart,1,54191.98,54191.98
+ORD-10740,2024-09-21,Cookbook,Books,North,GlobalMart,5,956.35,4781.75
+ORD-10741,2024-03-29,Comic,Books,South,UrbanGear,6,528.38,3170.28
+ORD-10742,2024-06-23,Mouse,Electronics,West,UrbanGear,3,64968.91,194906.73
+ORD-10743,2024-09-22,Monitor,Electronics,East,GreenHome,3,148690.1,446070.3
+ORD-10744,2024-11-13,Chair,Home & Garden,West,GlobalMart,4,13614.21,54456.84
+ORD-10745,2024-11-06,Jeans,Clothing,West,UrbanGear,5,1724.02,8620.1
+ORD-10746,2024-06-20,Smartphone,Electronics,North,GreenHome,1,79940.6,79940.6
+ORD-10747,2024-11-03,Jeans,Clothing,West,TechFlow,5,795.7,3978.5
+ORD-10748,2024-02-13,Cookbook,Books,South,TechFlow,1,1395.36,1395.36
+ORD-10749,2024-03-22,Lamp,Home & Garden,North,GlobalMart,3,8881.79,26645.37
+ORD-10750,2024-07-07,Lamp,Home & Garden,North,BookWorld,4,4701.03,18804.12
+ORD-10751,2024-12-03,Laptop,Electronics,East,TechFlow,5,110564.88,552824.4
+ORD-10752,2024-08-25,Jeans,Clothing,West,BookWorld,4,3205.31,12821.24
+ORD-10753,2024-01-07,Table,Home & Garden,West,GlobalMart,1,19381.61,19381.61
+ORD-10754,2024-09-26,Headphones,Electronics,South,BookWorld,1,11371.2,11371.2
+ORD-10755,2024-05-22,Table,Home & Garden,North,UrbanGear,4,13021.69,52086.76
+ORD-10756,2024-06-03,T-Shirt,Clothing,East,GreenHome,2,4022.03,8044.06
+ORD-10757,2024-03-03,Cookbook,Books,North,GreenHome,4,1063.92,4255.68
+ORD-10758,2024-06-14,Comic,Books,East,TechFlow,1,1790.69,1790.69
+ORD-10759,2024-10-24,Sneakers,Clothing,South,TechFlow,4,1240.72,4962.88
+ORD-10760,2024-07-05,Biography,Books,North,GreenHome,5,692.36,3461.8
+ORD-10761,2024-03-14,Chair,Home & Garden,South,TechFlow,4,8783.25,35133.0
+ORD-10762,2024-01-20,Table,Home & Garden,North,GreenHome,2,11194.32,22388.64
+ORD-10763,2024-09-30,Smartphone,Electronics,North,TechFlow,2,79772.85,159545.7
+ORD-10764,2024-06-08,Monitor,Electronics,West,TechFlow,1,12717.22,12717.22
+ORD-10765,2024-06-15,Cookbook,Books,South,GreenHome,4,321.34,1285.36
+ORD-10766,2024-08-19,Jeans,Clothing,North,TechFlow,1,4473.79,4473.79
+ORD-10767,2024-08-26,Cookbook,Books,East,TechFlow,2,1290.3,2580.6
+ORD-10768,2024-04-07,Hat,Clothing,North,TechFlow,5,2051.31,10256.55
+ORD-10769,2024-05-10,Science Textbook,Books,East,GlobalMart,6,1359.3,8155.8
+ORD-10770,2024-02-14,Lamp,Home & Garden,West,GreenHome,1,4442.04,4442.04
+ORD-10771,2024-07-09,Biography,Books,West,UrbanGear,2,1583.79,3167.58
+ORD-10772,2024-01-02,T-Shirt,Clothing,West,GlobalMart,3,3379.42,10138.26
+ORD-10773,2024-02-15,T-Shirt,Clothing,North,UrbanGear,4,3349.29,13397.16
+ORD-10774,2024-11-17,T-Shirt,Clothing,South,GreenHome,5,824.86,4124.3
+ORD-10775,2024-07-11,Fiction Novel,Books,West,BookWorld,1,1028.2,1028.2
+ORD-10776,2024-03-07,Table,Home & Garden,North,TechFlow,2,7748.78,15497.56
+ORD-10777,2024-02-25,Monitor,Electronics,South,UrbanGear,3,128710.53,386131.59
+ORD-10778,2024-01-09,Monitor,Electronics,East,GreenHome,2,33350.06,66700.12
+ORD-10779,2024-02-07,Fiction Novel,Books,East,BookWorld,6,1889.88,11339.28
+ORD-10780,2024-03-19,Smartphone,Electronics,West,GlobalMart,2,62950.37,125900.74
+ORD-10781,2024-12-03,Biography,Books,North,BookWorld,4,546.38,2185.52
+ORD-10782,2024-06-20,Monitor,Electronics,North,GreenHome,2,76684.32,153368.64
+ORD-10783,2024-08-27,Smartphone,Electronics,East,TechFlow,1,43367.46,43367.46
+ORD-10784,2024-01-23,Headphones,Electronics,North,TechFlow,2,25840.8,51681.6
+ORD-10785,2024-07-30,Mouse,Electronics,North,BookWorld,2,10499.55,20999.1
+ORD-10786,2024-10-02,Jacket,Clothing,South,GlobalMart,3,3343.17,10029.51
+ORD-10787,2024-05-11,Lamp,Home & Garden,West,BookWorld,4,14318.74,57274.96
+ORD-10788,2024-12-18,Rug,Home & Garden,West,TechFlow,4,12036.81,48147.24
+ORD-10789,2024-07-31,Hat,Clothing,East,UrbanGear,5,1793.59,8967.95
+ORD-10790,2024-08-30,Plant Pot,Home & Garden,West,BookWorld,3,6909.66,20728.98
+ORD-10791,2024-05-29,Biography,Books,East,TechFlow,2,1574.3,3148.6
+ORD-10792,2024-10-21,Lamp,Home & Garden,South,UrbanGear,3,15356.74,46070.22
+ORD-10793,2024-01-10,Science Textbook,Books,East,GlobalMart,1,289.43,289.43
+ORD-10794,2024-11-04,Rug,Home & Garden,South,BookWorld,5,10059.94,50299.7
+ORD-10795,2024-05-20,Cookbook,Books,East,GlobalMart,3,497.77,1493.31
+ORD-10796,2024-06-20,Lamp,Home & Garden,South,TechFlow,2,15680.91,31361.82
+ORD-10797,2024-01-25,Sneakers,Clothing,South,GlobalMart,2,4134.52,8269.04
+ORD-10798,2024-01-17,Plant Pot,Home & Garden,East,TechFlow,1,6250.32,6250.32
+ORD-10799,2024-09-19,Science Textbook,Books,East,GreenHome,4,227.1,908.4
+ORD-10800,2024-02-24,Science Textbook,Books,West,GreenHome,4,603.43,2413.72
+ORD-10801,2024-01-07,Table,Home & Garden,South,GlobalMart,3,15851.31,47553.93
+ORD-10802,2024-01-01,Laptop,Electronics,East,UrbanGear,3,5005.68,15017.04
+ORD-10803,2024-06-02,Sneakers,Clothing,West,GreenHome,1,2487.3,2487.3
+ORD-10804,2024-03-03,T-Shirt,Clothing,West,TechFlow,4,4766.91,19067.64
+ORD-10805,2024-11-27,Chair,Home & Garden,South,GreenHome,3,19828.55,59485.65
+ORD-10806,2024-06-02,Jeans,Clothing,West,BookWorld,1,1628.39,1628.39
+ORD-10807,2024-10-12,T-Shirt,Clothing,East,BookWorld,5,3023.75,15118.75
+ORD-10808,2024-09-27,Cookbook,Books,West,TechFlow,2,971.81,1943.62
+ORD-10809,2024-04-04,Laptop,Electronics,North,UrbanGear,2,19470.31,38940.62
+ORD-10810,2024-01-15,Jeans,Clothing,South,GreenHome,4,1034.27,4137.08
+ORD-10811,2024-12-29,Smartphone,Electronics,West,UrbanGear,3,15755.77,47267.31
+ORD-10812,2024-01-03,Mouse,Electronics,North,UrbanGear,1,66086.84,66086.84
+ORD-10813,2024-07-03,Plant Pot,Home & Garden,West,GlobalMart,3,3917.8,11753.4
+ORD-10814,2024-02-27,Rug,Home & Garden,South,TechFlow,1,9255.68,9255.68
+ORD-10815,2024-12-27,Laptop,Electronics,West,TechFlow,1,101894.03,101894.03
+ORD-10816,2024-12-15,Jeans,Clothing,West,UrbanGear,6,4253.91,25523.46
+ORD-10817,2024-05-30,Science Textbook,Books,North,GreenHome,1,1629.74,1629.74
+ORD-10818,2024-03-07,Headphones,Electronics,East,GlobalMart,3,82008.2,246024.6
+ORD-10819,2024-10-08,Comic,Books,East,UrbanGear,4,1186.97,4747.88
+ORD-10820,2024-12-25,Chair,Home & Garden,East,GreenHome,1,14806.64,14806.64
+ORD-10821,2024-05-30,Laptop,Electronics,North,GreenHome,3,41168.81,123506.43
+ORD-10822,2024-07-19,Table,Home & Garden,South,UrbanGear,4,6185.17,24740.68
+ORD-10823,2024-07-10,Mouse,Electronics,East,GlobalMart,3,17409.11,52227.33
+ORD-10824,2024-04-07,Biography,Books,North,GlobalMart,1,301.84,301.84
+ORD-10825,2024-09-18,Plant Pot,Home & Garden,South,GreenHome,2,2604.81,5209.62
+ORD-10826,2024-12-27,Science Textbook,Books,East,BookWorld,4,592.52,2370.08
+ORD-10827,2024-12-03,Smartphone,Electronics,East,UrbanGear,3,133861.45,401584.35
+ORD-10828,2024-10-26,Monitor,Electronics,West,BookWorld,2,149403.82,298807.64
+ORD-10829,2024-11-09,Plant Pot,Home & Garden,South,GreenHome,3,11877.44,35632.32
+ORD-10830,2024-05-24,Chair,Home & Garden,East,UrbanGear,1,18344.52,18344.52
+ORD-10831,2024-11-08,T-Shirt,Clothing,South,GlobalMart,5,1316.76,6583.8
+ORD-10832,2024-11-04,Fiction Novel,Books,South,BookWorld,3,1033.94,3101.82
+ORD-10833,2024-08-14,Monitor,Electronics,North,GlobalMart,3,133372.1,400116.3
+ORD-10834,2024-04-08,Sneakers,Clothing,South,GreenHome,4,4974.45,19897.8
+ORD-10835,2024-07-25,Jeans,Clothing,East,TechFlow,3,1053.9,3161.7
+ORD-10836,2024-01-14,Science Textbook,Books,West,GlobalMart,1,808.13,808.13
+ORD-10837,2024-11-04,Mouse,Electronics,East,GlobalMart,3,117056.54,351169.62
+ORD-10838,2024-07-14,Comic,Books,West,UrbanGear,6,1479.83,8878.98
+ORD-10839,2024-12-06,Monitor,Electronics,West,GreenHome,3,64611.57,193834.71
+ORD-10840,2024-12-10,Chair,Home & Garden,West,UrbanGear,4,16101.54,64406.16
+ORD-10841,2024-02-03,Chair,Home & Garden,West,UrbanGear,4,2283.01,9132.04
+ORD-10842,2024-06-02,Cookbook,Books,East,GreenHome,1,946.39,946.39
+ORD-10843,2024-02-26,Science Textbook,Books,West,TechFlow,5,1187.54,5937.7
+ORD-10844,2024-09-09,Headphones,Electronics,West,GlobalMart,1,43167.67,43167.67
+ORD-10845,2024-08-15,Laptop,Electronics,North,GlobalMart,3,112366.28,337098.84
+ORD-10846,2024-09-08,Rug,Home & Garden,East,BookWorld,4,17019.13,68076.52
+ORD-10847,2024-07-24,Cookbook,Books,West,BookWorld,6,1573.46,9440.76
+ORD-10848,2024-05-08,Headphones,Electronics,West,GreenHome,3,90008.68,270026.04
+ORD-10849,2024-06-19,Hat,Clothing,South,GreenHome,1,2731.96,2731.96
+ORD-10850,2024-04-08,Headphones,Electronics,West,TechFlow,2,147848.82,295697.64
+ORD-10851,2024-12-19,Monitor,Electronics,East,GlobalMart,2,120928.06,241856.12
+ORD-10852,2024-07-28,T-Shirt,Clothing,North,BookWorld,1,4742.17,4742.17
+ORD-10853,2024-09-05,T-Shirt,Clothing,North,GreenHome,4,4749.39,18997.56
+ORD-10854,2024-02-05,Hat,Clothing,South,BookWorld,3,4759.77,14279.31
+ORD-10855,2024-04-24,Rug,Home & Garden,East,BookWorld,4,7175.04,28700.16
+ORD-10856,2024-11-09,Monitor,Electronics,East,GlobalMart,1,107562.69,107562.69
+ORD-10857,2024-06-12,Cookbook,Books,South,TechFlow,1,967.28,967.28
+ORD-10858,2024-10-20,Fiction Novel,Books,West,UrbanGear,2,1347.65,2695.3
+ORD-10859,2024-12-22,Rug,Home & Garden,South,BookWorld,5,9929.72,49648.6
+ORD-10860,2024-11-25,T-Shirt,Clothing,North,BookWorld,7,1934.62,13542.34
+ORD-10861,2024-11-30,Jacket,Clothing,South,GlobalMart,6,2595.66,15573.96
+ORD-10862,2024-06-16,Lamp,Home & Garden,North,GlobalMart,1,6179.02,6179.02
+ORD-10863,2024-07-19,Hat,Clothing,South,BookWorld,3,1630.23,4890.69
+ORD-10864,2024-08-09,Biography,Books,East,TechFlow,6,1558.86,9353.16
+ORD-10865,2024-08-06,Plant Pot,Home & Garden,North,TechFlow,1,7785.1,7785.1
+ORD-10866,2024-03-03,Headphones,Electronics,East,GreenHome,1,132416.23,132416.23
+ORD-10867,2024-07-16,Chair,Home & Garden,West,GlobalMart,4,12321.14,49284.56
+ORD-10868,2024-07-07,Monitor,Electronics,North,GreenHome,3,41809.88,125429.64
+ORD-10869,2024-02-09,Plant Pot,Home & Garden,South,BookWorld,1,14804.68,14804.68
+ORD-10870,2024-07-27,Chair,Home & Garden,North,TechFlow,1,14183.56,14183.56
+ORD-10871,2024-06-14,Smartphone,Electronics,West,TechFlow,1,17514.02,17514.02
+ORD-10872,2024-02-19,Laptop,Electronics,South,GreenHome,3,116991.54,350974.62
+ORD-10873,2024-01-30,Cookbook,Books,West,UrbanGear,1,257.03,257.03
+ORD-10874,2024-07-20,Rug,Home & Garden,South,BookWorld,3,18685.14,56055.42
+ORD-10875,2024-05-25,Table,Home & Garden,South,TechFlow,4,18820.91,75283.64
+ORD-10876,2024-07-29,Comic,Books,East,TechFlow,3,1393.17,4179.51
+ORD-10877,2024-07-03,Plant Pot,Home & Garden,West,GreenHome,3,16008.63,48025.89
+ORD-10878,2024-09-10,Lamp,Home & Garden,South,GlobalMart,4,17689.99,70759.96
+ORD-10879,2024-09-21,Sneakers,Clothing,West,GlobalMart,1,667.39,667.39
+ORD-10880,2024-06-26,Lamp,Home & Garden,North,TechFlow,4,12984.26,51937.04
+ORD-10881,2024-10-20,Fiction Novel,Books,North,TechFlow,3,451.93,1355.79
+ORD-10882,2024-03-16,Rug,Home & Garden,East,GlobalMart,4,9337.03,37348.12
+ORD-10883,2024-04-11,Hat,Clothing,East,TechFlow,4,1315.7,5262.8
+ORD-10884,2024-09-18,Smartphone,Electronics,South,GlobalMart,2,140918.74,281837.48
+ORD-10885,2024-12-13,Mouse,Electronics,East,GreenHome,4,49143.43,196573.72
+ORD-10886,2024-09-11,Fiction Novel,Books,South,GlobalMart,1,670.68,670.68
+ORD-10887,2024-04-30,Jacket,Clothing,East,TechFlow,2,4904.46,9808.92
+ORD-10888,2024-02-04,Jacket,Clothing,East,UrbanGear,2,2852.9,5705.8
+ORD-10889,2024-07-29,Laptop,Electronics,East,GlobalMart,2,38882.45,77764.9
+ORD-10890,2024-08-20,Sneakers,Clothing,West,BookWorld,5,1579.53,7897.65
+ORD-10891,2024-04-11,Biography,Books,East,TechFlow,5,1586.85,7934.25
+ORD-10892,2024-02-24,Chair,Home & Garden,North,UrbanGear,2,13730.06,27460.12
+ORD-10893,2024-04-01,Biography,Books,West,TechFlow,2,1131.93,2263.86
+ORD-10894,2024-08-21,Smartphone,Electronics,West,TechFlow,1,26746.24,26746.24
+ORD-10895,2024-05-08,Laptop,Electronics,South,UrbanGear,2,69023.78,138047.56
+ORD-10896,2024-05-10,Table,Home & Garden,North,GreenHome,1,1926.93,1926.93
+ORD-10897,2024-05-06,Headphones,Electronics,West,UrbanGear,1,64168.65,64168.65
+ORD-10898,2024-07-22,Jeans,Clothing,North,GlobalMart,1,2886.01,2886.01
+ORD-10899,2024-02-04,Cookbook,Books,North,GlobalMart,4,384.71,1538.84
+ORD-10900,2024-03-05,Plant Pot,Home & Garden,East,GlobalMart,4,4091.45,16365.8
+ORD-10901,2024-11-07,Monitor,Electronics,North,GreenHome,4,97402.9,389611.6
+ORD-10902,2024-04-07,Table,Home & Garden,South,BookWorld,3,9910.89,29732.67
+ORD-10903,2024-02-23,Headphones,Electronics,West,GlobalMart,3,9575.14,28725.42
+ORD-10904,2024-07-22,Headphones,Electronics,West,GlobalMart,2,135064.31,270128.62
+ORD-10905,2024-12-16,Monitor,Electronics,West,GreenHome,2,46063.95,92127.9
+ORD-10906,2024-02-24,Smartphone,Electronics,South,BookWorld,3,45386.5,136159.5
+ORD-10907,2024-10-06,Cookbook,Books,East,UrbanGear,6,1386.19,8317.14
+ORD-10908,2024-11-16,Headphones,Electronics,South,GreenHome,3,134588.76,403766.28
+ORD-10909,2024-05-10,Table,Home & Garden,South,TechFlow,3,4680.62,14041.86
+ORD-10910,2024-06-19,Headphones,Electronics,East,UrbanGear,1,6140.65,6140.65
+ORD-10911,2024-07-24,Fiction Novel,Books,West,UrbanGear,1,1478.19,1478.19
+ORD-10912,2024-06-30,Smartphone,Electronics,East,GlobalMart,3,115770.72,347312.16
+ORD-10913,2024-10-06,Biography,Books,North,BookWorld,3,992.99,2978.97
+ORD-10914,2024-11-17,Comic,Books,North,GreenHome,4,485.26,1941.04
+ORD-10915,2024-12-09,T-Shirt,Clothing,West,GlobalMart,5,3181.71,15908.55
+ORD-10916,2024-07-06,Jeans,Clothing,West,GreenHome,5,1792.62,8963.1
+ORD-10917,2024-01-16,Table,Home & Garden,East,GreenHome,4,16646.21,66584.84
+ORD-10918,2024-04-09,Table,Home & Garden,East,UrbanGear,2,17005.67,34011.34
+ORD-10919,2024-11-21,Comic,Books,East,GlobalMart,6,845.88,5075.28
+ORD-10920,2024-03-19,Chair,Home & Garden,West,UrbanGear,4,13132.37,52529.48
+ORD-10921,2024-03-17,Sneakers,Clothing,West,GreenHome,1,2313.54,2313.54
+ORD-10922,2024-02-14,Hat,Clothing,South,TechFlow,3,2631.1,7893.3
+ORD-10923,2024-06-14,Rug,Home & Garden,North,BookWorld,3,9760.34,29281.02
+ORD-10924,2024-05-21,Science Textbook,Books,North,BookWorld,3,968.53,2905.59
+ORD-10925,2024-04-07,Jeans,Clothing,West,UrbanGear,4,1073.41,4293.64
+ORD-10926,2024-12-15,Mouse,Electronics,West,UrbanGear,4,71369.62,285478.48
+ORD-10927,2024-08-03,Fiction Novel,Books,East,BookWorld,3,1868.08,5604.24
+ORD-10928,2024-01-11,Headphones,Electronics,East,GlobalMart,3,83506.07,250518.21
+ORD-10929,2024-07-12,Mouse,Electronics,South,BookWorld,3,11206.7,33620.1
+ORD-10930,2024-05-23,Monitor,Electronics,East,UrbanGear,1,82543.22,82543.22
+ORD-10931,2024-03-10,T-Shirt,Clothing,South,GlobalMart,5,4456.24,22281.2
+ORD-10932,2024-10-20,Lamp,Home & Garden,North,GreenHome,1,16309.29,16309.29
+ORD-10933,2024-01-22,Hat,Clothing,North,GreenHome,1,978.72,978.72
+ORD-10934,2024-03-09,Headphones,Electronics,East,GreenHome,2,86854.39,173708.78
+ORD-10935,2024-11-22,Monitor,Electronics,East,UrbanGear,2,58849.28,117698.56
+ORD-10936,2024-06-03,Chair,Home & Garden,North,BookWorld,3,9322.15,27966.45
+ORD-10937,2024-05-07,Smartphone,Electronics,South,UrbanGear,1,46835.68,46835.68
+ORD-10938,2024-08-27,Jeans,Clothing,East,UrbanGear,4,3210.36,12841.44
+ORD-10939,2024-09-16,Monitor,Electronics,East,TechFlow,1,33201.47,33201.47
+ORD-10940,2024-01-26,Plant Pot,Home & Garden,South,TechFlow,3,15993.4,47980.2
+ORD-10941,2024-08-12,Fiction Novel,Books,South,GreenHome,5,1138.94,5694.7
+ORD-10942,2024-01-09,Biography,Books,East,GlobalMart,2,1182.5,2365.0
+ORD-10943,2024-06-30,Chair,Home & Garden,East,GlobalMart,3,10521.65,31564.95
+ORD-10944,2024-05-24,Sneakers,Clothing,West,GlobalMart,3,1322.51,3967.53
+ORD-10945,2024-01-13,Sneakers,Clothing,West,UrbanGear,2,4192.75,8385.5
+ORD-10946,2024-06-01,Comic,Books,West,TechFlow,6,1430.53,8583.18
+ORD-10947,2024-04-14,Biography,Books,West,GlobalMart,1,1310.55,1310.55
+ORD-10948,2024-06-21,Science Textbook,Books,South,GreenHome,1,705.94,705.94
+ORD-10949,2024-02-16,Headphones,Electronics,East,GreenHome,1,31349.37,31349.37
+ORD-10950,2024-05-05,Comic,Books,North,TechFlow,6,1768.57,10611.42
+ORD-10951,2024-07-06,Monitor,Electronics,South,GreenHome,1,20055.24,20055.24
+ORD-10952,2024-09-29,Plant Pot,Home & Garden,North,GlobalMart,1,14337.4,14337.4
+ORD-10953,2024-05-21,Jacket,Clothing,North,GreenHome,1,3245.77,3245.77
+ORD-10954,2024-07-02,Smartphone,Electronics,North,GreenHome,3,80073.3,240219.9
+ORD-10955,2024-09-18,Smartphone,Electronics,East,GreenHome,3,31811.31,95433.93
+ORD-10956,2024-09-15,Mouse,Electronics,North,BookWorld,2,69507.34,139014.68
+ORD-10957,2024-12-19,Headphones,Electronics,East,GreenHome,1,15426.51,15426.51
+ORD-10958,2024-04-17,Headphones,Electronics,East,GreenHome,1,58285.73,58285.73
+ORD-10959,2024-01-08,Science Textbook,Books,East,UrbanGear,5,261.92,1309.6
+ORD-10960,2024-05-29,Smartphone,Electronics,South,BookWorld,1,59848.6,59848.6
+ORD-10961,2024-12-17,Comic,Books,South,GlobalMart,6,704.8,4228.8
+ORD-10962,2024-03-10,Cookbook,Books,North,BookWorld,3,641.41,1924.23
+ORD-10963,2024-10-07,Jeans,Clothing,North,GlobalMart,2,4221.54,8443.08
+ORD-10964,2024-10-25,Biography,Books,West,GreenHome,2,575.84,1151.68
+ORD-10965,2024-04-22,Cookbook,Books,North,GlobalMart,4,1407.02,5628.08
+ORD-10966,2024-10-02,Fiction Novel,Books,East,BookWorld,1,1612.65,1612.65
+ORD-10967,2024-11-30,Monitor,Electronics,North,UrbanGear,2,78281.64,156563.28
+ORD-10968,2024-05-16,Table,Home & Garden,South,TechFlow,4,16522.2,66088.8
+ORD-10969,2024-02-22,Plant Pot,Home & Garden,West,TechFlow,2,7510.77,15021.54
+ORD-10970,2024-05-22,Sneakers,Clothing,East,TechFlow,1,1413.02,1413.02
+ORD-10971,2024-01-23,Science Textbook,Books,North,UrbanGear,1,1507.0,1507.0
+ORD-10972,2024-09-05,Hat,Clothing,West,UrbanGear,4,4460.47,17841.88
+ORD-10973,2024-06-15,Fiction Novel,Books,South,TechFlow,5,635.7,3178.5
+ORD-10974,2024-07-24,Science Textbook,Books,East,GreenHome,6,619.82,3718.92
+ORD-10975,2024-10-10,Hat,Clothing,East,GreenHome,3,1420.85,4262.55
+ORD-10976,2024-08-26,Science Textbook,Books,South,TechFlow,2,1905.35,3810.7
+ORD-10977,2024-08-08,Hat,Clothing,West,UrbanGear,3,4059.37,12178.11
+ORD-10978,2024-08-27,Rug,Home & Garden,South,GlobalMart,3,3393.11,10179.33
+ORD-10979,2024-12-28,Table,Home & Garden,East,GlobalMart,5,15461.09,77305.45
+ORD-10980,2024-08-13,Comic,Books,South,GreenHome,2,1821.76,3643.52
+ORD-10981,2024-02-10,Laptop,Electronics,West,GlobalMart,1,113034.94,113034.94
+ORD-10982,2024-09-24,Hat,Clothing,South,BookWorld,5,2299.85,11499.25
+ORD-10983,2024-11-06,Hat,Clothing,North,TechFlow,3,1317.19,3951.57
+ORD-10984,2024-07-24,Laptop,Electronics,North,BookWorld,1,124492.9,124492.9
+ORD-10985,2024-04-27,Jeans,Clothing,South,GreenHome,1,4906.08,4906.08
+ORD-10986,2024-08-21,Comic,Books,North,BookWorld,3,1367.13,4101.39
+ORD-10987,2024-08-28,Hat,Clothing,East,TechFlow,4,651.09,2604.36
+ORD-10988,2024-10-09,Chair,Home & Garden,South,GlobalMart,3,8157.54,24472.62
+ORD-10989,2024-01-12,Biography,Books,North,UrbanGear,6,318.7,1912.2
+ORD-10990,2024-11-15,Mouse,Electronics,North,GreenHome,5,75985.32,379926.6
+ORD-10991,2024-03-06,Fiction Novel,Books,West,GlobalMart,2,1177.94,2355.88
+ORD-10992,2024-09-15,Mouse,Electronics,East,TechFlow,3,39195.98,117587.94
+ORD-10993,2024-06-28,Table,Home & Garden,East,BookWorld,3,11638.37,34915.11
+ORD-10994,2024-01-18,Lamp,Home & Garden,North,GlobalMart,2,7686.98,15373.96
+ORD-10995,2024-11-11,Jacket,Clothing,North,GlobalMart,2,1512.7,3025.4
+ORD-10996,2024-10-14,Jeans,Clothing,West,BookWorld,3,3382.9,10148.7
+ORD-10997,2024-03-05,Jeans,Clothing,North,TechFlow,2,4042.24,8084.48
+ORD-10998,2024-09-10,Table,Home & Garden,South,BookWorld,2,14004.36,28008.72
+ORD-10999,2024-02-05,Jacket,Clothing,West,BookWorld,3,4463.93,13391.79
+ORD-11000,2024-12-07,Smartphone,Electronics,West,GreenHome,4,52300.54,209202.16
+ORD-11001,2024-07-15,Mouse,Electronics,West,GreenHome,3,48740.13,146220.39
+ORD-11002,2024-08-26,Fiction Novel,Books,West,TechFlow,5,1911.59,9557.95
+ORD-11003,2024-04-07,Fiction Novel,Books,North,GlobalMart,5,1516.24,7581.2
+ORD-11004,2024-11-04,Comic,Books,North,GreenHome,6,330.45,1982.7
+ORD-11005,2024-12-24,Rug,Home & Garden,South,GlobalMart,3,7001.79,21005.37
+ORD-11006,2024-06-22,Biography,Books,North,UrbanGear,2,1548.25,3096.5
+ORD-11007,2024-06-20,Fiction Novel,Books,West,GreenHome,2,1894.21,3788.42
+ORD-11008,2024-08-11,Headphones,Electronics,East,TechFlow,3,27181.19,81543.57
+ORD-11009,2024-12-14,Monitor,Electronics,South,BookWorld,2,86731.82,173463.64
+ORD-11010,2024-02-22,Fiction Novel,Books,East,UrbanGear,3,1955.23,5865.69
+ORD-11011,2024-11-14,Table,Home & Garden,East,BookWorld,6,10116.57,60699.42
+ORD-11012,2024-06-19,Rug,Home & Garden,West,BookWorld,4,8468.6,33874.4
+ORD-11013,2024-03-05,Science Textbook,Books,West,GreenHome,2,848.85,1697.7
+ORD-11014,2024-03-01,Rug,Home & Garden,East,UrbanGear,3,15305.75,45917.25
+ORD-11015,2024-06-25,T-Shirt,Clothing,West,UrbanGear,1,2743.38,2743.38
+ORD-11016,2024-08-25,Jeans,Clothing,North,TechFlow,1,2960.65,2960.65
+ORD-11017,2024-09-20,Jeans,Clothing,South,GreenHome,1,2823.41,2823.41
+ORD-11018,2024-12-20,Chair,Home & Garden,North,GreenHome,3,1164.83,3494.49
+ORD-11019,2024-09-20,Rug,Home & Garden,North,TechFlow,2,16298.15,32596.3
+ORD-11020,2024-06-04,Hat,Clothing,West,BookWorld,4,1843.38,7373.52
+ORD-11021,2024-02-03,Monitor,Electronics,East,BookWorld,3,100103.12,300309.36
+ORD-11022,2024-01-26,T-Shirt,Clothing,West,GlobalMart,3,3932.84,11798.52
+ORD-11023,2024-08-15,T-Shirt,Clothing,East,UrbanGear,4,4622.03,18488.12
+ORD-11024,2024-10-10,Jeans,Clothing,East,BookWorld,1,3746.95,3746.95
+ORD-11025,2024-10-31,Monitor,Electronics,West,BookWorld,2,115726.27,231452.54
+ORD-11026,2024-12-29,Biography,Books,North,BookWorld,7,1791.9,12543.3
+ORD-11027,2024-09-20,Cookbook,Books,East,UrbanGear,3,971.83,2915.49
+ORD-11028,2024-01-25,Chair,Home & Garden,North,TechFlow,4,17723.63,70894.52
+ORD-11029,2024-12-31,Mouse,Electronics,West,GlobalMart,1,12146.61,12146.61
+ORD-11030,2024-12-28,Smartphone,Electronics,East,UrbanGear,4,135420.01,541680.04
+ORD-11031,2024-11-13,Comic,Books,East,BookWorld,3,1957.28,5871.84
+ORD-11032,2024-12-11,Monitor,Electronics,East,GreenHome,3,98959.83,296879.49
+ORD-11033,2024-04-15,Lamp,Home & Garden,West,GlobalMart,3,14011.12,42033.36
+ORD-11034,2024-03-16,Lamp,Home & Garden,East,GlobalMart,3,1224.84,3674.52
+ORD-11035,2024-05-14,Comic,Books,West,BookWorld,2,1742.88,3485.76
+ORD-11036,2024-07-15,Plant Pot,Home & Garden,North,UrbanGear,4,2210.52,8842.08
+ORD-11037,2024-10-31,Hat,Clothing,North,BookWorld,1,2329.62,2329.62
+ORD-11038,2024-04-25,Comic,Books,North,TechFlow,4,1923.84,7695.36
+ORD-11039,2024-06-12,Monitor,Electronics,West,UrbanGear,1,24479.96,24479.96
+ORD-11040,2024-06-05,Monitor,Electronics,East,GlobalMart,3,44001.65,132004.95
+ORD-11041,2024-06-06,Smartphone,Electronics,North,TechFlow,1,93062.52,93062.52
+ORD-11042,2024-03-19,Comic,Books,South,GlobalMart,6,1054.6,6327.6
+ORD-11043,2024-02-12,Jacket,Clothing,West,UrbanGear,2,4267.97,8535.94
+ORD-11044,2024-09-23,Laptop,Electronics,South,GreenHome,1,39557.43,39557.43
+ORD-11045,2024-01-21,Comic,Books,North,BookWorld,6,1861.49,11168.94
+ORD-11046,2024-02-23,Smartphone,Electronics,East,BookWorld,3,19333.36,58000.08
+ORD-11047,2024-02-26,Hat,Clothing,South,UrbanGear,2,2681.63,5363.26
+ORD-11048,2024-05-17,T-Shirt,Clothing,North,GreenHome,2,4856.05,9712.1
+ORD-11049,2024-11-03,Jeans,Clothing,North,GlobalMart,6,2577.19,15463.14
+ORD-11050,2024-10-15,Laptop,Electronics,North,TechFlow,2,37268.74,74537.48
+ORD-11051,2024-01-28,Fiction Novel,Books,West,UrbanGear,4,570.53,2282.12
+ORD-11052,2024-08-20,Fiction Novel,Books,West,GreenHome,2,1586.83,3173.66
+ORD-11053,2024-07-04,Hat,Clothing,West,GreenHome,5,4438.79,22193.95
+ORD-11054,2024-09-30,Sneakers,Clothing,South,GlobalMart,1,3584.04,3584.04
+ORD-11055,2024-08-29,Table,Home & Garden,North,GreenHome,4,4921.99,19687.96
+ORD-11056,2024-10-19,T-Shirt,Clothing,North,GreenHome,3,4294.51,12883.53
+ORD-11057,2024-10-24,Table,Home & Garden,South,GreenHome,4,16753.34,67013.36
+ORD-11058,2024-05-30,Chair,Home & Garden,South,TechFlow,4,15059.19,60236.76
+ORD-11059,2024-01-12,Sneakers,Clothing,East,BookWorld,2,4606.56,9213.12
+ORD-11060,2024-02-14,Chair,Home & Garden,North,BookWorld,3,5531.99,16595.97
+ORD-11061,2024-03-02,Smartphone,Electronics,West,TechFlow,1,39518.27,39518.27
+ORD-11062,2024-07-19,Cookbook,Books,West,GlobalMart,2,1662.72,3325.44
+ORD-11063,2024-08-29,Chair,Home & Garden,East,TechFlow,1,7255.27,7255.27
+ORD-11064,2024-06-29,Lamp,Home & Garden,North,UrbanGear,1,8933.51,8933.51
+ORD-11065,2024-08-30,Science Textbook,Books,North,UrbanGear,5,1965.86,9829.3
+ORD-11066,2024-04-04,Jeans,Clothing,North,GlobalMart,4,4960.94,19843.76
+ORD-11067,2024-01-16,Monitor,Electronics,South,BookWorld,2,64259.43,128518.86
+ORD-11068,2024-01-23,Biography,Books,South,TechFlow,2,1537.61,3075.22
+ORD-11069,2024-03-29,Fiction Novel,Books,North,UrbanGear,3,505.63,1516.89
+ORD-11070,2024-10-12,Jeans,Clothing,West,GreenHome,1,793.75,793.75
+ORD-11071,2024-04-01,Chair,Home & Garden,East,BookWorld,4,10822.84,43291.36
+ORD-11072,2024-03-13,Fiction Novel,Books,North,BookWorld,1,483.99,483.99
+ORD-11073,2024-09-14,Cookbook,Books,North,BookWorld,5,1497.99,7489.95
+ORD-11074,2024-12-29,Hat,Clothing,North,TechFlow,4,3093.9,12375.6
+ORD-11075,2024-10-15,Sneakers,Clothing,South,GreenHome,1,1547.52,1547.52
+ORD-11076,2024-08-10,Hat,Clothing,East,TechFlow,4,4731.39,18925.56
+ORD-11077,2024-08-31,Jeans,Clothing,North,TechFlow,5,4749.4,23747.0
+ORD-11078,2024-10-14,Laptop,Electronics,South,BookWorld,1,92826.5,92826.5
+ORD-11079,2024-10-24,Chair,Home & Garden,West,TechFlow,2,12735.26,25470.52
+ORD-11080,2024-06-12,Table,Home & Garden,South,TechFlow,4,12190.83,48763.32
+ORD-11081,2024-02-09,Hat,Clothing,North,BookWorld,2,989.72,1979.44
+ORD-11082,2024-04-23,T-Shirt,Clothing,North,GreenHome,4,673.79,2695.16
+ORD-11083,2024-12-15,Smartphone,Electronics,West,BookWorld,4,134120.0,536480.0
+ORD-11084,2024-01-11,T-Shirt,Clothing,West,BookWorld,4,4870.65,19482.6
+ORD-11085,2024-01-12,Comic,Books,West,GreenHome,5,800.8,4004.0
+ORD-11086,2024-05-30,Table,Home & Garden,East,UrbanGear,2,16194.49,32388.98
+ORD-11087,2024-05-29,Table,Home & Garden,South,BookWorld,1,8229.58,8229.58
+ORD-11088,2024-04-07,Headphones,Electronics,West,GlobalMart,3,76538.15,229614.45
+ORD-11089,2024-03-20,Mouse,Electronics,West,GlobalMart,3,114078.36,342235.08
+ORD-11090,2024-05-07,Smartphone,Electronics,North,GreenHome,2,144654.5,289309.0
+ORD-11091,2024-01-17,Monitor,Electronics,East,GreenHome,3,33975.32,101925.96
+ORD-11092,2024-08-26,Monitor,Electronics,East,BookWorld,2,39167.86,78335.72
+ORD-11093,2024-05-16,Mouse,Electronics,South,BookWorld,2,124026.9,248053.8
+ORD-11094,2024-03-09,Plant Pot,Home & Garden,West,UrbanGear,1,14827.91,14827.91
+ORD-11095,2024-06-14,Sneakers,Clothing,North,GlobalMart,4,4441.57,17766.28
+ORD-11096,2024-01-30,Mouse,Electronics,South,GreenHome,1,144170.35,144170.35
+ORD-11097,2024-02-18,Rug,Home & Garden,West,BookWorld,3,8883.5,26650.5
+ORD-11098,2024-01-03,Headphones,Electronics,East,GreenHome,2,33012.07,66024.14
+ORD-11099,2024-06-28,Comic,Books,East,BookWorld,5,1765.67,8828.35
+ORD-11100,2024-06-24,Hat,Clothing,North,GreenHome,2,2773.15,5546.3
+ORD-11101,2024-07-12,Fiction Novel,Books,West,UrbanGear,4,1520.16,6080.64
+ORD-11102,2024-09-21,Cookbook,Books,North,GreenHome,4,218.47,873.88
+ORD-11103,2024-04-18,Smartphone,Electronics,West,TechFlow,3,148765.3,446295.9
+ORD-11104,2024-02-05,Mouse,Electronics,East,TechFlow,2,33540.0,67080.0
+ORD-11105,2024-04-22,Sneakers,Clothing,West,BookWorld,4,3335.98,13343.92
+ORD-11106,2024-05-25,Hat,Clothing,South,GreenHome,1,2175.61,2175.61
+ORD-11107,2024-07-17,Biography,Books,West,TechFlow,3,244.28,732.84
+ORD-11108,2024-05-30,Chair,Home & Garden,North,UrbanGear,3,17181.35,51544.05
+ORD-11109,2024-09-16,Plant Pot,Home & Garden,North,UrbanGear,4,1192.28,4769.12
+ORD-11110,2024-08-24,Mouse,Electronics,South,BookWorld,3,16556.77,49670.31
+ORD-11111,2024-07-17,Monitor,Electronics,West,TechFlow,2,15464.44,30928.88
+ORD-11112,2024-08-06,T-Shirt,Clothing,East,GreenHome,4,926.15,3704.6
+ORD-11113,2024-04-12,Biography,Books,East,GreenHome,4,1632.53,6530.12
+ORD-11114,2024-08-23,Comic,Books,East,GlobalMart,4,1216.18,4864.72
+ORD-11115,2024-08-12,Sneakers,Clothing,West,GlobalMart,1,3969.48,3969.48
+ORD-11116,2024-09-02,Fiction Novel,Books,South,GreenHome,2,244.99,489.98
+ORD-11117,2024-01-28,Headphones,Electronics,South,GlobalMart,2,132089.46,264178.92
+ORD-11118,2024-11-03,Fiction Novel,Books,East,TechFlow,3,430.4,1291.2
+ORD-11119,2024-11-04,Science Textbook,Books,North,GreenHome,5,1254.75,6273.75
+ORD-11120,2024-12-27,Jeans,Clothing,North,GreenHome,5,1046.44,5232.2
+ORD-11121,2024-06-06,Science Textbook,Books,South,TechFlow,6,779.64,4677.84
+ORD-11122,2024-06-16,Smartphone,Electronics,North,GlobalMart,1,113994.26,113994.26
+ORD-11123,2024-12-15,Headphones,Electronics,North,UrbanGear,3,148096.61,444289.83
+ORD-11124,2024-01-16,Rug,Home & Garden,East,BookWorld,4,17362.08,69448.32
+ORD-11125,2024-12-24,Biography,Books,South,BookWorld,3,773.67,2321.01
+ORD-11126,2024-12-14,Science Textbook,Books,West,GreenHome,6,1401.88,8411.28
+ORD-11127,2024-08-06,Mouse,Electronics,South,BookWorld,3,141315.83,423947.49
+ORD-11128,2024-01-29,Jacket,Clothing,East,UrbanGear,2,851.52,1703.04
+ORD-11129,2024-04-20,Plant Pot,Home & Garden,East,UrbanGear,2,17450.63,34901.26
+ORD-11130,2024-07-02,Comic,Books,North,UrbanGear,5,1037.72,5188.6
+ORD-11131,2024-01-27,Laptop,Electronics,North,GlobalMart,3,90998.46,272995.38
+ORD-11132,2024-03-01,Biography,Books,North,GlobalMart,6,1331.47,7988.82
+ORD-11133,2024-12-28,Monitor,Electronics,South,TechFlow,4,79664.33,318657.32
+ORD-11134,2024-01-16,Cookbook,Books,South,TechFlow,2,348.57,697.14
+ORD-11135,2024-12-25,Comic,Books,North,GreenHome,4,1217.46,4869.84
+ORD-11136,2024-05-15,Laptop,Electronics,South,GreenHome,2,135086.66,270173.32
+ORD-11137,2024-04-06,Comic,Books,North,GlobalMart,3,843.43,2530.29
+ORD-11138,2024-09-14,Science Textbook,Books,West,UrbanGear,5,1627.13,8135.65
+ORD-11139,2024-08-14,T-Shirt,Clothing,East,GlobalMart,5,3955.58,19777.9
+ORD-11140,2024-05-24,Jacket,Clothing,West,BookWorld,1,4557.6,4557.6
+ORD-11141,2024-03-02,Plant Pot,Home & Garden,South,BookWorld,4,12341.05,49364.2
+ORD-11142,2024-06-30,Smartphone,Electronics,East,GreenHome,2,10143.9,20287.8
+ORD-11143,2024-08-06,Jacket,Clothing,North,UrbanGear,1,4659.72,4659.72
+ORD-11144,2024-02-28,T-Shirt,Clothing,South,UrbanGear,1,1702.24,1702.24
+ORD-11145,2024-01-20,Mouse,Electronics,West,GreenHome,2,73333.63,146667.26
+ORD-11146,2024-03-24,Laptop,Electronics,South,GlobalMart,1,77316.88,77316.88
+ORD-11147,2024-04-14,Smartphone,Electronics,East,TechFlow,2,113354.7,226709.4
+ORD-11148,2024-02-06,Rug,Home & Garden,North,TechFlow,3,17403.75,52211.25
+ORD-11149,2024-11-26,Smartphone,Electronics,West,TechFlow,2,50311.79,100623.58
+ORD-11150,2024-01-21,Plant Pot,Home & Garden,South,GlobalMart,1,9195.61,9195.61
+ORD-11151,2024-09-27,Science Textbook,Books,North,GreenHome,5,1810.64,9053.2
+ORD-11152,2024-03-27,Jeans,Clothing,North,GreenHome,2,1815.2,3630.4
+ORD-11153,2024-09-13,Jacket,Clothing,North,GlobalMart,4,1998.33,7993.32
+ORD-11154,2024-10-13,Sneakers,Clothing,North,UrbanGear,2,878.15,1756.3
+ORD-11155,2024-03-30,Headphones,Electronics,East,GreenHome,3,20361.59,61084.77
+ORD-11156,2024-03-31,Chair,Home & Garden,South,UrbanGear,4,5664.15,22656.6
+ORD-11157,2024-12-11,Smartphone,Electronics,East,GreenHome,3,135998.66,407995.98
+ORD-11158,2024-06-20,Table,Home & Garden,East,BookWorld,3,16136.68,48410.04
+ORD-11159,2024-05-05,Hat,Clothing,North,BookWorld,5,4636.11,23180.55
+ORD-11160,2024-02-29,Chair,Home & Garden,East,TechFlow,4,13380.64,53522.56
+ORD-11161,2024-07-24,Lamp,Home & Garden,South,UrbanGear,4,6479.78,25919.12
+ORD-11162,2024-04-02,Biography,Books,East,UrbanGear,2,1411.52,2823.04
+ORD-11163,2024-10-05,Headphones,Electronics,North,TechFlow,2,54877.73,109755.46
+ORD-11164,2024-09-03,Table,Home & Garden,East,UrbanGear,4,13165.86,52663.44
+ORD-11165,2024-08-09,Table,Home & Garden,South,BookWorld,1,4475.93,4475.93
+ORD-11166,2024-11-12,Lamp,Home & Garden,East,BookWorld,5,6890.87,34454.35
+ORD-11167,2024-01-28,Jacket,Clothing,North,TechFlow,4,3892.87,15571.48
+ORD-11168,2024-09-08,T-Shirt,Clothing,North,GreenHome,3,4048.85,12146.55
+ORD-11169,2024-07-23,Biography,Books,South,GreenHome,3,1687.79,5063.37
+ORD-11170,2024-05-06,Cookbook,Books,North,BookWorld,4,364.13,1456.52
+ORD-11171,2024-12-06,Science Textbook,Books,West,UrbanGear,6,1751.83,10510.98
+ORD-11172,2024-01-23,Cookbook,Books,South,GreenHome,5,1617.04,8085.2
+ORD-11173,2024-10-23,Biography,Books,North,UrbanGear,1,990.93,990.93
+ORD-11174,2024-08-15,Sneakers,Clothing,North,GlobalMart,1,1641.39,1641.39
+ORD-11175,2024-09-03,Biography,Books,North,TechFlow,4,1245.33,4981.32
+ORD-11176,2024-02-28,Hat,Clothing,East,UrbanGear,1,870.75,870.75
+ORD-11177,2024-05-07,T-Shirt,Clothing,West,GlobalMart,1,2718.66,2718.66
+ORD-11178,2024-03-16,Lamp,Home & Garden,East,BookWorld,4,16440.19,65760.76
+ORD-11179,2024-04-14,Chair,Home & Garden,West,BookWorld,4,5591.02,22364.08
+ORD-11180,2024-02-05,Comic,Books,West,BookWorld,3,1118.01,3354.03
+ORD-11181,2024-08-25,Cookbook,Books,South,TechFlow,2,1540.22,3080.44
+ORD-11182,2024-10-30,Chair,Home & Garden,North,GreenHome,3,16078.64,48235.92
+ORD-11183,2024-01-27,Table,Home & Garden,South,GlobalMart,3,15099.89,45299.67
+ORD-11184,2024-03-22,Biography,Books,East,GlobalMart,2,454.34,908.68
+ORD-11185,2024-05-21,Comic,Books,West,TechFlow,1,260.79,260.79
+ORD-11186,2024-11-03,Comic,Books,East,TechFlow,8,1770.96,14167.68
+ORD-11187,2024-07-15,Lamp,Home & Garden,West,GreenHome,1,16402.68,16402.68
+ORD-11188,2024-01-24,Hat,Clothing,South,GreenHome,5,2457.82,12289.1
+ORD-11189,2024-09-11,Jeans,Clothing,South,GreenHome,2,1832.58,3665.16
+ORD-11190,2024-03-28,Science Textbook,Books,South,GreenHome,2,1580.23,3160.46
+ORD-11191,2024-12-09,Headphones,Electronics,West,TechFlow,3,71240.11,213720.33
+ORD-11192,2024-11-26,Laptop,Electronics,North,GreenHome,2,25049.52,50099.04
+ORD-11193,2024-05-24,Rug,Home & Garden,East,BookWorld,1,4177.04,4177.04
+ORD-11194,2024-10-23,Fiction Novel,Books,East,UrbanGear,3,1818.82,5456.46
+ORD-11195,2024-12-24,Science Textbook,Books,East,GlobalMart,4,383.8,1535.2
+ORD-11196,2024-01-26,T-Shirt,Clothing,West,UrbanGear,5,2463.67,12318.35
+ORD-11197,2024-02-26,Mouse,Electronics,West,UrbanGear,3,32204.43,96613.29
+ORD-11198,2024-07-03,Hat,Clothing,East,GreenHome,2,1415.14,2830.28
+ORD-11199,2024-02-16,Rug,Home & Garden,North,GreenHome,4,4657.13,18628.52
+ORD-11200,2024-12-19,Headphones,Electronics,North,TechFlow,3,96227.81,288683.43
+ORD-11201,2024-12-13,Comic,Books,East,UrbanGear,4,1516.03,6064.12
+ORD-11202,2024-06-30,Headphones,Electronics,North,TechFlow,2,126434.44,252868.88
+ORD-11203,2024-03-20,Table,Home & Garden,North,TechFlow,3,13920.41,41761.23
+ORD-11204,2024-01-14,Rug,Home & Garden,East,BookWorld,3,14664.82,43994.46
+ORD-11205,2024-09-28,T-Shirt,Clothing,South,TechFlow,3,1731.87,5195.61
+ORD-11206,2024-05-02,Smartphone,Electronics,East,BookWorld,3,143274.98,429824.94
+ORD-11207,2024-03-15,Comic,Books,West,GreenHome,2,1466.17,2932.34
+ORD-11208,2024-10-04,Rug,Home & Garden,West,BookWorld,4,8771.08,35084.32
+ORD-11209,2024-02-02,Science Textbook,Books,North,GlobalMart,3,520.6,1561.8
+ORD-11210,2024-09-24,Jeans,Clothing,West,GlobalMart,2,3209.23,6418.46
+ORD-11211,2024-02-18,T-Shirt,Clothing,West,GlobalMart,4,3541.88,14167.52
+ORD-11212,2024-07-18,Monitor,Electronics,East,GreenHome,1,119555.51,119555.51
+ORD-11213,2024-03-09,Headphones,Electronics,North,GlobalMart,1,137198.24,137198.24
+ORD-11214,2024-02-21,Science Textbook,Books,East,TechFlow,4,1156.48,4625.92
+ORD-11215,2024-04-01,Plant Pot,Home & Garden,West,TechFlow,3,13187.53,39562.59
+ORD-11216,2024-06-01,Comic,Books,West,UrbanGear,2,731.24,1462.48
+ORD-11217,2024-01-26,Hat,Clothing,East,GreenHome,3,4098.03,12294.09
+ORD-11218,2024-04-03,Lamp,Home & Garden,North,UrbanGear,3,12294.73,36884.19
+ORD-11219,2024-06-26,Chair,Home & Garden,South,TechFlow,1,19029.98,19029.98
+ORD-11220,2024-07-11,Rug,Home & Garden,East,GlobalMart,3,14791.51,44374.53
+ORD-11221,2024-12-16,Chair,Home & Garden,West,UrbanGear,1,2517.87,2517.87
+ORD-11222,2024-11-19,Lamp,Home & Garden,South,UrbanGear,5,19730.44,98652.2
+ORD-11223,2024-08-15,Plant Pot,Home & Garden,West,GreenHome,2,18141.4,36282.8
+ORD-11224,2024-09-01,Fiction Novel,Books,East,BookWorld,4,1375.93,5503.72
+ORD-11225,2024-10-15,Rug,Home & Garden,East,GreenHome,4,10355.58,41422.32
+ORD-11226,2024-10-12,Jeans,Clothing,South,BookWorld,3,778.23,2334.69
+ORD-11227,2024-10-12,Plant Pot,Home & Garden,North,GlobalMart,1,13944.62,13944.62
+ORD-11228,2024-03-10,Hat,Clothing,East,GlobalMart,5,2693.17,13465.85
+ORD-11229,2024-07-22,Monitor,Electronics,North,BookWorld,2,145327.38,290654.76
+ORD-11230,2024-03-27,Plant Pot,Home & Garden,East,GlobalMart,2,14560.18,29120.36
+ORD-11231,2024-12-05,Sneakers,Clothing,East,BookWorld,5,2319.57,11597.85
+ORD-11232,2024-02-12,T-Shirt,Clothing,West,GlobalMart,1,3935.11,3935.11
+ORD-11233,2024-03-08,Cookbook,Books,East,GreenHome,5,1099.43,5497.15
+ORD-11234,2024-12-05,Mouse,Electronics,South,GlobalMart,3,6584.6,19753.8
+ORD-11235,2024-01-11,Science Textbook,Books,North,GreenHome,6,1059.53,6357.18
+ORD-11236,2024-10-14,T-Shirt,Clothing,West,BookWorld,5,4972.71,24863.55
+ORD-11237,2024-12-01,Science Textbook,Books,North,UrbanGear,4,1776.15,7104.6
+ORD-11238,2024-02-16,Plant Pot,Home & Garden,West,BookWorld,3,15979.05,47937.15
+ORD-11239,2024-02-07,Chair,Home & Garden,East,GlobalMart,4,8474.1,33896.4
+ORD-11240,2024-03-23,Monitor,Electronics,East,TechFlow,1,54927.55,54927.55
+ORD-11241,2024-09-14,Mouse,Electronics,West,GlobalMart,1,72291.0,72291.0
+ORD-11242,2024-03-16,Rug,Home & Garden,North,GreenHome,4,9315.51,37262.04
+ORD-11243,2024-01-15,Monitor,Electronics,West,BookWorld,1,38893.4,38893.4
+ORD-11244,2024-08-30,Jeans,Clothing,North,GlobalMart,3,1005.43,3016.29
+ORD-11245,2024-06-25,Rug,Home & Garden,East,GreenHome,1,7144.34,7144.34
+ORD-11246,2024-03-20,Sneakers,Clothing,South,UrbanGear,4,1340.99,5363.96
+ORD-11247,2024-07-25,Jeans,Clothing,West,TechFlow,5,4100.15,20500.75
+ORD-11248,2024-10-29,Comic,Books,South,BookWorld,1,367.99,367.99
+ORD-11249,2024-04-12,Lamp,Home & Garden,South,UrbanGear,1,15731.32,15731.32
+ORD-11250,2024-04-23,Science Textbook,Books,North,GreenHome,1,1687.25,1687.25
+ORD-11251,2024-08-18,Rug,Home & Garden,West,BookWorld,1,6418.86,6418.86
+ORD-11252,2024-12-01,Chair,Home & Garden,West,GlobalMart,3,17825.66,53476.98
+ORD-11253,2024-05-29,Table,Home & Garden,North,BookWorld,2,7714.01,15428.02
+ORD-11254,2024-12-27,Science Textbook,Books,South,TechFlow,5,1381.33,6906.65
+ORD-11255,2024-02-02,Biography,Books,South,GreenHome,2,1125.81,2251.62
+ORD-11256,2024-10-03,Rug,Home & Garden,East,TechFlow,3,11425.78,34277.34
+ORD-11257,2024-03-31,Sneakers,Clothing,South,GreenHome,5,2423.75,12118.75
+ORD-11258,2024-09-06,Rug,Home & Garden,South,GlobalMart,1,18421.43,18421.43
+ORD-11259,2024-12-12,Comic,Books,West,UrbanGear,5,1349.53,6747.65
+ORD-11260,2024-04-05,Mouse,Electronics,East,BookWorld,3,54746.26,164238.78
+ORD-11261,2024-11-13,Jeans,Clothing,East,UrbanGear,3,3806.71,11420.13
+ORD-11262,2024-04-20,Headphones,Electronics,West,BookWorld,2,119402.9,238805.8
+ORD-11263,2024-01-29,Monitor,Electronics,South,BookWorld,1,132587.75,132587.75
+ORD-11264,2024-01-15,Monitor,Electronics,West,GreenHome,2,72525.28,145050.56
+ORD-11265,2024-08-11,Mouse,Electronics,North,GlobalMart,2,136374.53,272749.06
+ORD-11266,2024-09-06,Biography,Books,North,GlobalMart,1,726.43,726.43
+ORD-11267,2024-02-15,Comic,Books,West,BookWorld,2,721.08,1442.16
+ORD-11268,2024-05-26,T-Shirt,Clothing,South,BookWorld,3,4990.43,14971.29
+ORD-11269,2024-05-25,Chair,Home & Garden,East,UrbanGear,3,7324.89,21974.67
+ORD-11270,2024-04-11,Laptop,Electronics,East,GreenHome,3,62972.76,188918.28
+ORD-11271,2024-12-25,Lamp,Home & Garden,West,TechFlow,5,10691.66,53458.3
+ORD-11272,2024-11-05,Biography,Books,South,UrbanGear,6,339.98,2039.88
+ORD-11273,2024-02-26,Lamp,Home & Garden,East,GlobalMart,3,11060.56,33181.68
+ORD-11274,2024-02-02,Jacket,Clothing,East,BookWorld,2,2993.11,5986.22
+ORD-11275,2024-01-14,Headphones,Electronics,East,BookWorld,1,108603.57,108603.57
+ORD-11276,2024-12-17,Table,Home & Garden,West,UrbanGear,3,9729.39,29188.17
+ORD-11277,2024-01-10,Monitor,Electronics,North,BookWorld,3,104878.38,314635.14
+ORD-11278,2024-06-19,Mouse,Electronics,South,GreenHome,1,122661.7,122661.7
+ORD-11279,2024-08-14,Smartphone,Electronics,South,BookWorld,1,20380.63,20380.63
+ORD-11280,2024-01-20,Smartphone,Electronics,North,GreenHome,3,8913.67,26741.01
+ORD-11281,2024-02-08,Biography,Books,North,GreenHome,5,1520.37,7601.85
+ORD-11282,2024-12-29,Chair,Home & Garden,North,UrbanGear,4,8517.98,34071.92
+ORD-11283,2024-11-16,Laptop,Electronics,North,GreenHome,4,70015.34,280061.36
+ORD-11284,2024-03-05,Lamp,Home & Garden,East,GlobalMart,4,5114.85,20459.4
+ORD-11285,2024-03-05,T-Shirt,Clothing,East,GreenHome,4,3286.78,13147.12
+ORD-11286,2024-04-27,Plant Pot,Home & Garden,South,GlobalMart,4,11712.77,46851.08
+ORD-11287,2024-06-01,Hat,Clothing,South,BookWorld,3,4875.13,14625.39
+ORD-11288,2024-07-31,Sneakers,Clothing,East,GreenHome,3,4079.68,12239.04
+ORD-11289,2024-06-06,Table,Home & Garden,North,GlobalMart,2,11592.58,23185.16
+ORD-11290,2024-04-23,Lamp,Home & Garden,South,BookWorld,4,16813.59,67254.36
+ORD-11291,2024-11-14,Chair,Home & Garden,East,BookWorld,3,7714.67,23144.01
+ORD-11292,2024-04-09,Comic,Books,West,UrbanGear,1,1999.27,1999.27
+ORD-11293,2024-09-17,Fiction Novel,Books,East,GreenHome,2,667.16,1334.32
+ORD-11294,2024-08-12,Fiction Novel,Books,East,GlobalMart,6,684.45,4106.7
+ORD-11295,2024-09-11,Headphones,Electronics,North,UrbanGear,1,122394.09,122394.09
+ORD-11296,2024-04-16,Biography,Books,South,UrbanGear,3,992.51,2977.53
+ORD-11297,2024-02-06,Hat,Clothing,North,BookWorld,1,1906.71,1906.71
+ORD-11298,2024-04-09,Biography,Books,South,GreenHome,4,848.51,3394.04
+ORD-11299,2024-05-27,Jeans,Clothing,South,TechFlow,2,1554.61,3109.22
+ORD-11300,2024-10-07,Mouse,Electronics,East,GreenHome,1,36255.42,36255.42
+ORD-11301,2024-01-07,Headphones,Electronics,West,GlobalMart,1,80833.76,80833.76
+ORD-11302,2024-02-23,Smartphone,Electronics,East,GreenHome,3,93554.74,280664.22
+ORD-11303,2024-07-26,Fiction Novel,Books,East,UrbanGear,2,1143.27,2286.54
+ORD-11304,2024-04-28,Comic,Books,West,BookWorld,5,1988.89,9944.45
+ORD-11305,2024-08-08,Monitor,Electronics,East,BookWorld,3,34583.74,103751.22
+ORD-11306,2024-04-18,Sneakers,Clothing,North,BookWorld,5,851.74,4258.7
+ORD-11307,2024-08-08,Plant Pot,Home & Garden,West,UrbanGear,2,4310.87,8621.74
+ORD-11308,2024-08-19,Comic,Books,West,TechFlow,2,1646.04,3292.08
+ORD-11309,2024-12-18,Chair,Home & Garden,North,BookWorld,5,17188.3,85941.5
+ORD-11310,2024-12-15,Sneakers,Clothing,South,BookWorld,5,3651.6,18258.0
+ORD-11311,2024-10-31,Monitor,Electronics,North,GlobalMart,3,66448.42,199345.26
+ORD-11312,2024-12-19,Chair,Home & Garden,North,GreenHome,2,5138.42,10276.84
+ORD-11313,2024-04-20,Table,Home & Garden,South,TechFlow,2,8552.56,17105.12
+ORD-11314,2024-07-23,Smartphone,Electronics,North,BookWorld,3,128523.33,385569.99
+ORD-11315,2024-04-24,Jeans,Clothing,South,TechFlow,3,645.01,1935.03
+ORD-11316,2024-09-29,Laptop,Electronics,East,TechFlow,1,123876.39,123876.39
+ORD-11317,2024-05-18,Chair,Home & Garden,East,GlobalMart,4,8498.44,33993.76
+ORD-11318,2024-02-04,Mouse,Electronics,North,GreenHome,1,136550.01,136550.01
+ORD-11319,2024-12-12,Hat,Clothing,South,GreenHome,2,2321.2,4642.4
+ORD-11320,2024-12-09,Smartphone,Electronics,East,BookWorld,3,112553.81,337661.43
+ORD-11321,2024-01-15,Jeans,Clothing,South,BookWorld,4,3472.14,13888.56
+ORD-11322,2024-04-27,Jeans,Clothing,East,BookWorld,4,619.27,2477.08
+ORD-11323,2024-03-18,Rug,Home & Garden,North,GlobalMart,1,16617.57,16617.57
+ORD-11324,2024-04-30,Rug,Home & Garden,West,BookWorld,3,4611.6,13834.8
+ORD-11325,2024-03-17,Biography,Books,East,GreenHome,4,1217.96,4871.84
+ORD-11326,2024-01-21,Headphones,Electronics,East,GlobalMart,1,111285.49,111285.49
+ORD-11327,2024-03-27,T-Shirt,Clothing,West,BookWorld,3,2025.04,6075.12
+ORD-11328,2024-09-08,Rug,Home & Garden,East,GreenHome,4,4388.53,17554.12
+ORD-11329,2024-09-01,Cookbook,Books,South,UrbanGear,6,288.27,1729.62
+ORD-11330,2024-04-22,Headphones,Electronics,West,UrbanGear,1,118893.8,118893.8
+ORD-11331,2024-04-23,Smartphone,Electronics,South,UrbanGear,1,95916.41,95916.41
+ORD-11332,2024-01-01,Fiction Novel,Books,North,TechFlow,1,1247.89,1247.89
+ORD-11333,2024-04-07,Plant Pot,Home & Garden,North,GreenHome,1,12166.53,12166.53
+ORD-11334,2024-02-22,Biography,Books,West,BookWorld,1,1949.65,1949.65
+ORD-11335,2024-03-09,Biography,Books,East,GlobalMart,6,1142.87,6857.22
+ORD-11336,2024-05-09,Laptop,Electronics,East,UrbanGear,2,56176.64,112353.28
+ORD-11337,2024-01-07,Science Textbook,Books,East,UrbanGear,3,1179.91,3539.73
+ORD-11338,2024-07-15,Sneakers,Clothing,South,GlobalMart,3,3592.29,10776.87
+ORD-11339,2024-06-01,Laptop,Electronics,East,BookWorld,2,143448.39,286896.78
+ORD-11340,2024-11-24,Rug,Home & Garden,East,GreenHome,1,12104.78,12104.78
+ORD-11341,2024-02-16,Lamp,Home & Garden,East,UrbanGear,4,8777.08,35108.32
+ORD-11342,2024-11-28,Headphones,Electronics,North,GlobalMart,3,104971.78,314915.34
+ORD-11343,2024-02-07,Smartphone,Electronics,West,UrbanGear,3,112699.83,338099.49
+ORD-11344,2024-08-23,Science Textbook,Books,West,GreenHome,1,1237.91,1237.91
+ORD-11345,2024-03-09,Sneakers,Clothing,East,UrbanGear,1,4505.21,4505.21
+ORD-11346,2024-03-30,Jacket,Clothing,South,GreenHome,3,2867.13,8601.39
+ORD-11347,2024-06-16,Plant Pot,Home & Garden,North,UrbanGear,1,19543.48,19543.48
+ORD-11348,2024-08-04,T-Shirt,Clothing,East,GlobalMart,4,1217.07,4868.28
+ORD-11349,2024-11-11,Smartphone,Electronics,North,GreenHome,4,104980.78,419923.12
+ORD-11350,2024-01-17,Biography,Books,East,TechFlow,5,686.93,3434.65
+ORD-11351,2024-09-23,Science Textbook,Books,East,GlobalMart,5,1260.76,6303.8
+ORD-11352,2024-11-22,Science Textbook,Books,North,GreenHome,6,1823.33,10939.98
+ORD-11353,2024-05-21,T-Shirt,Clothing,East,UrbanGear,1,1086.84,1086.84
+ORD-11354,2024-08-14,Biography,Books,North,GreenHome,3,1230.67,3692.01
+ORD-11355,2024-12-07,Laptop,Electronics,East,UrbanGear,4,139914.52,559658.08
+ORD-11356,2024-12-17,Biography,Books,East,UrbanGear,3,874.87,2624.61
+ORD-11357,2024-02-15,Rug,Home & Garden,East,TechFlow,1,5414.84,5414.84
+ORD-11358,2024-08-18,Jacket,Clothing,South,GlobalMart,1,3920.41,3920.41
+ORD-11359,2024-01-21,Lamp,Home & Garden,North,GlobalMart,4,4866.18,19464.72
+ORD-11360,2024-10-13,Plant Pot,Home & Garden,South,TechFlow,2,6009.32,12018.64
+ORD-11361,2024-12-31,Science Textbook,Books,East,GlobalMart,4,1567.72,6270.88
+ORD-11362,2024-11-08,Sneakers,Clothing,West,BookWorld,5,4891.03,24455.15
+ORD-11363,2024-01-23,Jeans,Clothing,North,GlobalMart,3,818.17,2454.51
+ORD-11364,2024-11-08,Biography,Books,East,GlobalMart,6,372.78,2236.68
+ORD-11365,2024-09-09,Mouse,Electronics,South,GreenHome,1,17751.58,17751.58
+ORD-11366,2024-06-29,Fiction Novel,Books,East,TechFlow,4,921.43,3685.72
+ORD-11367,2024-07-20,Headphones,Electronics,North,UrbanGear,2,125958.42,251916.84
+ORD-11368,2024-01-19,Jacket,Clothing,East,BookWorld,2,1392.78,2785.56
+ORD-11369,2024-05-28,Biography,Books,South,GlobalMart,5,994.82,4974.1
+ORD-11370,2024-10-10,T-Shirt,Clothing,South,BookWorld,4,3553.96,14215.84
+ORD-11371,2024-12-30,Cookbook,Books,South,UrbanGear,3,1670.41,5011.23
+ORD-11372,2024-04-28,Plant Pot,Home & Garden,South,UrbanGear,2,19013.41,38026.82
+ORD-11373,2024-07-26,Sneakers,Clothing,East,BookWorld,5,1255.8,6279.0
+ORD-11374,2024-11-26,Chair,Home & Garden,West,BookWorld,4,16356.53,65426.12
+ORD-11375,2024-01-25,Headphones,Electronics,West,UrbanGear,2,102019.59,204039.18
+ORD-11376,2024-09-17,Cookbook,Books,East,GlobalMart,6,722.61,4335.66
+ORD-11377,2024-01-02,Science Textbook,Books,South,TechFlow,5,610.95,3054.75
+ORD-11378,2024-11-17,Rug,Home & Garden,West,TechFlow,3,8396.44,25189.32
+ORD-11379,2024-11-09,Science Textbook,Books,East,GlobalMart,4,1368.59,5474.36
+ORD-11380,2024-12-03,Science Textbook,Books,West,GlobalMart,7,1953.12,13671.84
+ORD-11381,2024-12-31,Hat,Clothing,North,GlobalMart,2,1510.55,3021.1
+ORD-11382,2024-02-29,Rug,Home & Garden,East,GlobalMart,4,7630.21,30520.84
+ORD-11383,2024-01-29,Comic,Books,East,GreenHome,6,1253.92,7523.52
+ORD-11384,2024-11-19,Chair,Home & Garden,East,GreenHome,4,2572.35,10289.4
+ORD-11385,2024-07-22,Jacket,Clothing,North,TechFlow,1,3725.73,3725.73
+ORD-11386,2024-12-02,Plant Pot,Home & Garden,West,GlobalMart,3,13033.37,39100.11
+ORD-11387,2024-06-02,Jeans,Clothing,North,BookWorld,5,1660.96,8304.8
+ORD-11388,2024-05-09,Hat,Clothing,East,TechFlow,4,2265.61,9062.44
+ORD-11389,2024-06-25,Smartphone,Electronics,North,BookWorld,2,74573.27,149146.54
+ORD-11390,2024-11-03,Lamp,Home & Garden,West,BookWorld,2,1541.18,3082.36
+ORD-11391,2024-07-14,Lamp,Home & Garden,West,UrbanGear,1,6583.44,6583.44
+ORD-11392,2024-11-15,Fiction Novel,Books,East,BookWorld,6,1597.51,9585.06
+ORD-11393,2024-04-05,Comic,Books,West,BookWorld,4,1294.74,5178.96
+ORD-11394,2024-05-03,Hat,Clothing,South,BookWorld,4,1565.64,6262.56
+ORD-11395,2024-02-11,Monitor,Electronics,West,UrbanGear,3,148773.69,446321.07
+ORD-11396,2024-10-06,Smartphone,Electronics,West,TechFlow,1,88432.95,88432.95
+ORD-11397,2024-07-01,Table,Home & Garden,West,BookWorld,3,16311.84,48935.52
+ORD-11398,2024-05-17,Hat,Clothing,East,TechFlow,4,2634.71,10538.84
+ORD-11399,2024-04-20,Headphones,Electronics,West,GreenHome,2,125198.48,250396.96
+ORD-11400,2024-09-21,Lamp,Home & Garden,South,TechFlow,4,1683.08,6732.32
+ORD-11401,2024-06-14,Hat,Clothing,North,GreenHome,2,618.94,1237.88
+ORD-11402,2024-11-02,Hat,Clothing,South,TechFlow,6,4060.25,24361.5
+ORD-11403,2024-06-08,Table,Home & Garden,North,GlobalMart,2,3051.85,6103.7
+ORD-11404,2024-04-30,Cookbook,Books,North,TechFlow,5,1661.66,8308.3
+ORD-11405,2024-09-15,Comic,Books,East,BookWorld,6,1573.25,9439.5
+ORD-11406,2024-07-22,Lamp,Home & Garden,East,BookWorld,3,12472.48,37417.44
+ORD-11407,2024-08-11,Monitor,Electronics,North,GlobalMart,2,100319.47,200638.94
+ORD-11408,2024-01-17,Table,Home & Garden,North,BookWorld,3,7127.45,21382.35
+ORD-11409,2024-10-25,Jeans,Clothing,East,TechFlow,3,3280.03,9840.09
+ORD-11410,2024-04-20,T-Shirt,Clothing,East,BookWorld,2,587.91,1175.82
+ORD-11411,2024-10-08,Comic,Books,South,BookWorld,3,466.3,1398.9
+ORD-11412,2024-09-19,Fiction Novel,Books,West,BookWorld,2,1965.13,3930.26
+ORD-11413,2024-09-03,Monitor,Electronics,West,TechFlow,3,113597.2,340791.6
+ORD-11414,2024-09-23,Mouse,Electronics,North,TechFlow,1,85812.75,85812.75
+ORD-11415,2024-01-17,Comic,Books,North,GreenHome,4,1675.82,6703.28
+ORD-11416,2024-12-03,Jeans,Clothing,North,BookWorld,6,2644.32,15865.92
+ORD-11417,2024-05-12,Science Textbook,Books,South,UrbanGear,6,346.74,2080.44
+ORD-11418,2024-04-12,Mouse,Electronics,North,UrbanGear,3,44769.69,134309.07
+ORD-11419,2024-01-18,Laptop,Electronics,North,BookWorld,3,116555.15,349665.45
+ORD-11420,2024-06-14,Headphones,Electronics,North,TechFlow,1,59934.24,59934.24
+ORD-11421,2024-05-17,T-Shirt,Clothing,West,UrbanGear,2,2953.68,5907.36
+ORD-11422,2024-01-18,Science Textbook,Books,East,BookWorld,6,448.83,2692.98
+ORD-11423,2024-11-13,Chair,Home & Garden,West,UrbanGear,3,13966.94,41900.82
+ORD-11424,2024-09-30,Lamp,Home & Garden,West,GreenHome,4,9794.22,39176.88
+ORD-11425,2024-05-07,Sneakers,Clothing,South,TechFlow,5,708.29,3541.45
+ORD-11426,2024-04-29,Comic,Books,East,GlobalMart,6,1028.11,6168.66
+ORD-11427,2024-10-31,Hat,Clothing,South,UrbanGear,4,4356.33,17425.32
+ORD-11428,2024-11-18,Biography,Books,North,GreenHome,5,1088.59,5442.95
+ORD-11429,2024-04-09,Table,Home & Garden,West,GreenHome,4,3660.57,14642.28
+ORD-11430,2024-01-11,Plant Pot,Home & Garden,East,UrbanGear,2,7988.12,15976.24
+ORD-11431,2024-08-21,Lamp,Home & Garden,West,GreenHome,3,13313.04,39939.12
+ORD-11432,2024-05-02,T-Shirt,Clothing,West,GreenHome,2,3775.9,7551.8
+ORD-11433,2024-06-26,Hat,Clothing,South,UrbanGear,5,3856.13,19280.65
+ORD-11434,2024-01-16,Chair,Home & Garden,South,BookWorld,1,3258.55,3258.55
+ORD-11435,2024-02-22,Monitor,Electronics,East,TechFlow,3,118728.72,356186.16
+ORD-11436,2024-05-26,Chair,Home & Garden,East,GlobalMart,3,12059.26,36177.78
+ORD-11437,2024-04-08,Smartphone,Electronics,East,GreenHome,3,13983.79,41951.37
+ORD-11438,2024-02-25,Fiction Novel,Books,South,GreenHome,1,841.14,841.14
+ORD-11439,2024-04-26,Comic,Books,North,TechFlow,4,594.54,2378.16
+ORD-11440,2024-09-28,Lamp,Home & Garden,South,TechFlow,3,7706.33,23118.99
+ORD-11441,2024-11-30,Lamp,Home & Garden,West,GlobalMart,6,14244.44,85466.64
+ORD-11442,2024-08-20,Chair,Home & Garden,South,BookWorld,3,1284.04,3852.12
+ORD-11443,2024-01-23,Cookbook,Books,South,GreenHome,3,482.38,1447.14
+ORD-11444,2024-03-19,Rug,Home & Garden,North,GreenHome,1,7580.41,7580.41
+ORD-11445,2024-06-09,Headphones,Electronics,North,GlobalMart,2,35065.72,70131.44
+ORD-11446,2024-01-21,Mouse,Electronics,North,UrbanGear,1,49077.43,49077.43
+ORD-11447,2024-12-26,Biography,Books,South,GlobalMart,5,611.43,3057.15
+ORD-11448,2024-12-28,Sneakers,Clothing,South,TechFlow,4,3023.0,12092.0
+ORD-11449,2024-10-30,Science Textbook,Books,South,BookWorld,2,801.7,1603.4
+ORD-11450,2024-03-13,Monitor,Electronics,West,GreenHome,1,141423.21,141423.21
+ORD-11451,2024-08-03,Jacket,Clothing,East,BookWorld,1,4642.12,4642.12
+ORD-11452,2024-06-22,Fiction Novel,Books,South,GlobalMart,2,303.82,607.64
+ORD-11453,2024-11-13,Biography,Books,East,GlobalMart,7,615.68,4309.76
+ORD-11454,2024-10-20,Biography,Books,South,GreenHome,4,432.94,1731.76
+ORD-11455,2024-06-27,Rug,Home & Garden,South,UrbanGear,3,10916.22,32748.66
+ORD-11456,2024-06-30,Jeans,Clothing,South,GlobalMart,3,3971.51,11914.53
+ORD-11457,2024-03-18,Hat,Clothing,East,BookWorld,1,2940.75,2940.75
+ORD-11458,2024-03-11,Monitor,Electronics,East,BookWorld,1,125320.41,125320.41
+ORD-11459,2024-12-04,Lamp,Home & Garden,East,GreenHome,5,10649.84,53249.2
+ORD-11460,2024-12-30,Lamp,Home & Garden,East,GlobalMart,4,8679.04,34716.16
+ORD-11461,2024-05-14,Lamp,Home & Garden,West,GreenHome,2,4422.79,8845.58
+ORD-11462,2024-04-24,Table,Home & Garden,West,UrbanGear,2,18566.23,37132.46
+ORD-11463,2024-12-07,Headphones,Electronics,West,TechFlow,4,6126.61,24506.44
+ORD-11464,2024-02-10,Mouse,Electronics,East,BookWorld,3,48999.05,146997.15
+ORD-11465,2024-02-19,Jacket,Clothing,West,GlobalMart,4,4968.68,19874.72
+ORD-11466,2024-06-08,Table,Home & Garden,East,TechFlow,3,4753.77,14261.31
+ORD-11467,2024-10-10,Smartphone,Electronics,East,GreenHome,1,128831.72,128831.72
+ORD-11468,2024-11-30,T-Shirt,Clothing,East,BookWorld,4,1684.23,6736.92
+ORD-11469,2024-12-08,Comic,Books,North,GlobalMart,5,1431.47,7157.35
+ORD-11470,2024-03-12,Rug,Home & Garden,North,GlobalMart,3,10433.42,31300.26
+ORD-11471,2024-09-23,Sneakers,Clothing,South,BookWorld,2,2544.13,5088.26
+ORD-11472,2024-08-28,Headphones,Electronics,East,GreenHome,2,74665.44,149330.88
+ORD-11473,2024-05-09,Sneakers,Clothing,West,UrbanGear,4,1164.26,4657.04
+ORD-11474,2024-12-23,Smartphone,Electronics,West,GreenHome,2,10252.1,20504.2
+ORD-11475,2024-02-21,Biography,Books,East,GlobalMart,1,947.31,947.31
+ORD-11476,2024-07-25,Sneakers,Clothing,South,UrbanGear,2,1468.66,2937.32
+ORD-11477,2024-03-12,Sneakers,Clothing,South,GreenHome,1,4428.07,4428.07
+ORD-11478,2024-07-06,Monitor,Electronics,East,GreenHome,1,122724.33,122724.33
+ORD-11479,2024-04-03,Laptop,Electronics,North,BookWorld,2,122121.97,244243.94
+ORD-11480,2024-03-08,Science Textbook,Books,North,GreenHome,6,1214.76,7288.56
+ORD-11481,2024-07-29,Science Textbook,Books,East,GlobalMart,2,373.13,746.26
+ORD-11482,2024-07-28,Jacket,Clothing,West,GreenHome,5,4690.1,23450.5
+ORD-11483,2024-04-18,Jacket,Clothing,North,GlobalMart,1,1489.49,1489.49
+ORD-11484,2024-11-12,Biography,Books,South,GreenHome,7,1527.38,10691.66
+ORD-11485,2024-09-29,Laptop,Electronics,South,GreenHome,3,41070.86,123212.58
+ORD-11486,2024-05-18,Monitor,Electronics,East,TechFlow,2,136687.14,273374.28
+ORD-11487,2024-07-12,Biography,Books,East,UrbanGear,5,260.45,1302.25
+ORD-11488,2024-05-29,Chair,Home & Garden,North,BookWorld,4,1654.49,6617.96
+ORD-11489,2024-12-21,Laptop,Electronics,South,GlobalMart,4,38603.18,154412.72
+ORD-11490,2024-08-18,T-Shirt,Clothing,West,BookWorld,2,587.65,1175.3
+ORD-11491,2024-11-22,Hat,Clothing,North,BookWorld,4,3088.97,12355.88
+ORD-11492,2024-05-11,Monitor,Electronics,West,UrbanGear,3,9556.22,28668.66
+ORD-11493,2024-07-30,Fiction Novel,Books,South,GreenHome,4,1368.38,5473.52
+ORD-11494,2024-03-24,Sneakers,Clothing,East,BookWorld,4,4107.63,16430.52
+ORD-11495,2024-11-14,Plant Pot,Home & Garden,North,UrbanGear,4,14398.22,57592.88
+ORD-11496,2024-01-04,T-Shirt,Clothing,East,GlobalMart,3,2478.54,7435.62
+ORD-11497,2024-07-31,Headphones,Electronics,North,UrbanGear,1,11749.72,11749.72
+ORD-11498,2024-03-12,T-Shirt,Clothing,South,UrbanGear,4,2184.87,8739.48
+ORD-11499,2024-04-04,Sneakers,Clothing,South,GlobalMart,5,2202.99,11014.95
