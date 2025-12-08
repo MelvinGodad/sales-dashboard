@@ -7,46 +7,65 @@ def generate_sales_data(num_rows=1500):
     
     # Configuration
     categories = {
-        'Electronics': ['Laptop', 'Smartphone', 'Headphones', 'Monitor', 'Mouse'],
-        'Clothing': ['T-Shirt', 'Jeans', 'Jacket', 'Sneakers', 'Hat'],
-        'Home & Garden': ['Chair', 'Table', 'Lamp', 'Plant Pot', 'Rug'],
-        'Books': ['Fiction Novel', 'Science Textbook', 'Cookbook', 'Biography', 'Comic']
+        'Electronics': [
+            ('Laptop', 45000, 150000), ('Smartphone', 15000, 120000), 
+            ('Headphones', 2000, 25000), ('Monitor', 8000, 35000), 
+            ('Mouse', 500, 5000), ('Keyboard', 1000, 15000), 
+            ('Smart Watch', 3000, 35000), ('Tablet', 12000, 80000)
+        ],
+        'Clothing': [
+            ('T-Shirt', 400, 2500), ('Jeans', 1200, 5000), 
+            ('Jacket', 2000, 10000), ('Sneakers', 1500, 12000), 
+            ('Hat', 300, 1500), ('Socks', 100, 500), ('Dress', 1500, 8000)
+        ],
+        'Home & Garden': [
+            ('Chair', 2000, 15000), ('Table', 5000, 35000), 
+            ('Lamp', 800, 8000), ('Plant Pot', 200, 3000), 
+            ('Rug', 1500, 15000), ('Cushion', 300, 2000),
+            ('Bookshelf', 3000, 20000)
+        ],
+        'Books': [
+            ('Fiction Novel', 200, 800), ('Science Textbook', 500, 2000), 
+            ('Cookbook', 400, 1500), ('Biography', 300, 1200), 
+            ('Comic', 150, 600), ('Art Book', 1000, 5000)
+        ]
     }
     
     regions = ['North', 'South', 'East', 'West']
-    companies = ['TechFlow', 'UrbanGear', 'GreenHome', 'BookWorld', 'GlobalMart']
+    companies = [
+        'TechFlow Solutions', 'UrbanGear Retail', 'GreenHome Interiors', 
+        'BookWorld Ltd', 'GlobalMart Inc.', 'Alpha Corp', 'BlueSky Traders',
+        'NextGen Systems', 'DailyNeeds Store', 'Elite Fashions'
+    ]
     
     header = ['Order ID', 'Date', 'Product', 'Category', 'Region', 'Company', 'Quantity', 'Unit Price', 'Total Sales']
     data = []
-    start_date = datetime(2024, 1, 1)
+    start_date = datetime(2023, 1, 1) # Extended to 2 years data
     
     for i in range(num_rows):
         # Date with seasonality (more sales in Q4)
-        days_offset = random.randint(0, 365)
+        days_offset = random.randint(0, 730)
         date = start_date + timedelta(days=days_offset)
         month = date.month
         
         # Category and Product
-        category = random.choice(list(categories.keys()))
-        product = random.choice(categories[category])
+        category_name = random.choice(list(categories.keys()))
+        product_info = random.choice(categories[category_name])
+        product_name = product_info[0]
+        min_price = product_info[1]
+        max_price = product_info[2]
         
         # Region and Company
         region = random.choice(regions)
         company = random.choice(companies)
         
-        # Price and Quantity (INR)
-        if category == 'Electronics':
-            price = round(random.uniform(5000, 150000), 2) # Laptops, phones etc.
-            quantity = random.randint(1, 3)
-        elif category == 'Clothing':
-            price = round(random.uniform(500, 5000), 2)
-            quantity = random.randint(1, 5)
-        elif category == 'Home & Garden':
-            price = round(random.uniform(1000, 20000), 2)
-            quantity = random.randint(1, 4)
-        else: # Books
-            price = round(random.uniform(200, 2000), 2)
-            quantity = random.randint(1, 6)
+        # Price and Quantity
+        price = round(random.uniform(min_price, max_price), 2)
+        quantity = random.randint(1, 10)
+            
+        # Seasonality effect on Quantity (higher in Nov/Dec)
+        if month in [10, 11, 12]:
+            quantity += random.randint(1, 3)
             
         # Seasonality effect on Quantity (higher in Nov/Dec)
         if month in [11, 12]:
@@ -57,8 +76,8 @@ def generate_sales_data(num_rows=1500):
         data.append([
             f"ORD-{10000+i}",
             date.strftime("%Y-%m-%d"),
-            product,
-            category,
+            product_name,
+            category_name,
             region,
             company,
             quantity,

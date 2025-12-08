@@ -200,36 +200,57 @@
             color: var(--text-primary);
         }
 
-        /* Navigation Tabs */
+        /* Dashboard Layout */
+        .dashboard-content {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+        }
+
+        /* Navigation Sidebar */
         .tabs {
             display: flex;
-            justify-content: center;
-            gap: 10px;
-            margin-bottom: 20px;
+            flex-direction: column;
+            gap: 15px;
+            width: 250px;
+            flex-shrink: 0;
+            margin-bottom: 0;
+            /* Override previous margin */
         }
 
         .tab-btn {
-            padding: 12px 24px;
+            padding: 15px 20px;
             background-color: var(--card-bg);
             border: 1px solid var(--border-color);
-            border-radius: 30px;
+            border-radius: 12px;
             cursor: pointer;
             font-size: 1em;
             font-weight: 600;
             color: var(--text-secondary);
             transition: all 0.2s;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
         }
 
         .tab-btn:hover {
             color: var(--accent-color);
             border-color: var(--accent-color);
+            transform: translateX(5px);
         }
 
         .tab-btn.active {
             background-color: var(--accent-color);
             color: white;
             border-color: var(--accent-color);
-            box-shadow: 0 4px 6px rgba(51, 102, 255, 0.3);
+            box-shadow: 0 4px 10px rgba(51, 102, 255, 0.2);
+            transform: scale(1.02);
+        }
+
+        .tab-btn.active::after {
+            content: '→';
+            font-weight: bold;
         }
 
         /* Charts Area */
@@ -238,25 +259,49 @@
             padding: 30px;
             border-radius: 12px;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-            height: 500px;
+            height: 600px;
+            /* Increased height */
+            flex-grow: 1;
             position: relative;
         }
 
         .chart-view {
             display: none;
+            flex-direction: column;
             width: 100%;
             height: 100%;
         }
 
         .chart-view.active {
-            display: block;
+            display: flex;
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        .chart-container {
+            flex-grow: 1;
+            position: relative;
+            width: 100%;
+            min-height: 0;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         h2.chart-title {
             margin-top: 0;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
             color: var(--text-primary);
-            text-align: center;
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 15px;
         }
     </style>
 </head>
@@ -340,29 +385,65 @@
                 </div>
             </div>
 
-            <div class="tabs">
-                <button class="tab-btn active" onclick="switchTab('trend')">Monthly Trend</button>
-                <button class="tab-btn" onclick="switchTab('category')">By Category</button>
-                <button class="tab-btn" onclick="switchTab('region')">By Region</button>
-                <button class="tab-btn" onclick="switchTab('product')">Top Products</button>
-            </div>
+            <div class="dashboard-content">
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab('trend')">Monthly Trend</button>
+                    <button class="tab-btn" onclick="switchTab('category')">By Category</button>
+                    <button class="tab-btn" onclick="switchTab('region')">By Region</button>
+                    <button class="tab-btn" onclick="switchTab('product')">Top Products</button>
+                    <button class="tab-btn" onclick="switchTab('customer')">Customer Insights</button>
+                    <button class="tab-btn" onclick="switchTab('key-insights')">Key Findings</button>
+                </div>
 
-            <div class="chart-wrapper">
-                <div id="trend" class="chart-view active">
-                    <h2 class="chart-title">Monthly Sales Trend</h2>
-                    <canvas id="trendChart"></canvas>
-                </div>
-                <div id="category" class="chart-view">
-                    <h2 class="chart-title">Sales by Category</h2>
-                    <canvas id="categoryChart"></canvas>
-                </div>
-                <div id="region" class="chart-view">
-                    <h2 class="chart-title">Sales by Region</h2>
-                    <canvas id="regionChart"></canvas>
-                </div>
-                <div id="product" class="chart-view">
-                    <h2 class="chart-title">Top 5 Products</h2>
-                    <canvas id="productChart"></canvas>
+                <div class="chart-wrapper">
+                    <div id="trend" class="chart-view active">
+                        <h2 class="chart-title">Monthly Sales Trend</h2>
+                        <div class="chart-container">
+                            <canvas id="trendChart"></canvas>
+                        </div>
+                    </div>
+                    <div id="category" class="chart-view">
+                        <h2 class="chart-title">Sales by Category</h2>
+                        <div class="chart-container">
+                            <canvas id="categoryChart"></canvas>
+                        </div>
+                    </div>
+                    <div id="region" class="chart-view">
+                        <h2 class="chart-title">Sales by Region</h2>
+                        <div class="chart-container">
+                            <canvas id="regionChart"></canvas>
+                        </div>
+                    </div>
+                    <div id="product" class="chart-view">
+                        <h2 class="chart-title">Top 5 Products</h2>
+                        <div class="chart-container">
+                            <canvas id="productChart"></canvas>
+                        </div>
+                    </div>
+                    <div id="customer" class="chart-view">
+                        <h2 class="chart-title">Customer Analysis</h2>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; height: 100%;">
+                            <div>
+                                <h3 style="text-align: center; color: var(--text-secondary);">Top 10 Customers</h3>
+                                <div class="chart-container">
+                                    <canvas id="customerChart"></canvas>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 style="text-align: center; color: var(--text-secondary);">Customer Share</h3>
+                                <div class="chart-container">
+                                    <canvas id="customerPieChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="key-insights" class="chart-view">
+                        <h2 class="chart-title">Key Findings & Analysis</h2>
+                        <div id="insightsContent"
+                            style="padding: 20px; font-size: 1.1em; line-height: 1.6; color: var(--text-primary);">
+                            <!-- Dynamic content will be inserted here -->
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -451,7 +532,10 @@
             });
 
             updateKPIs(filteredData);
+
             updateCharts(filteredData);
+            updateCustomerCharts(filteredData);
+            updateKeyInsights(filteredData);
         }
 
         function updateKPIs(data) {
@@ -541,6 +625,92 @@
             }, commonOptions);
         }
 
+        function updateCustomerCharts(data) {
+            const salesByCompany = {};
+            data.forEach(row => {
+                salesByCompany[row['Company']] = (salesByCompany[row['Company']] || 0) + row['Total Sales'];
+            });
+
+            const topCustomers = Object.entries(salesByCompany)
+                .sort((a, b) => b[1] - a[1])
+                .slice(0, 10);
+
+            const commonOptions = {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { labels: { color: '#102a43' } } },
+                scales: {
+                    y: { ticks: { color: '#627d98' }, grid: { color: '#d9e2ec' } },
+                    x: { ticks: { color: '#627d98' }, grid: { display: false } }
+                }
+            };
+
+            renderChart('customerChart', 'bar', {
+                labels: topCustomers.map(c => c[0]),
+                datasets: [{
+                    label: 'Revenue',
+                    data: topCustomers.map(c => c[1]),
+                    backgroundColor: '#3366ff',
+                    borderRadius: 4
+                }]
+            }, commonOptions);
+
+            renderChart('customerPieChart', 'doughnut', {
+                labels: topCustomers.map(c => c[0]),
+                datasets: [{
+                    data: topCustomers.map(c => c[1]),
+                    backgroundColor: ['#3366ff', '#3EBD93', '#F4A261', '#E76F51', '#2A9D8F', '#E9C46A', '#264653', '#8AB17D', '#B5838D', '#6D597A'],
+                    borderWidth: 1
+                }]
+            }, { ...commonOptions, scales: {} });
+        }
+
+        function updateKeyInsights(data) {
+            if (data.length === 0) {
+                document.getElementById('insightsContent').innerHTML = '<p>No data available for analysis.</p>';
+                return;
+            }
+
+            const totalRevenue = data.reduce((sum, row) => sum + row['Total Sales'], 0);
+            const totalOrders = data.length;
+            const avgOrderValue = totalRevenue / totalOrders;
+
+            // Trend Analysis
+            const salesByMonth = {};
+            data.forEach(row => {
+                const date = new Date(row['Date']);
+                const monthKey = date.toLocaleString('default', { month: 'long', year: 'numeric' });
+                salesByMonth[monthKey] = (salesByMonth[monthKey] || 0) + row['Total Sales'];
+            });
+            const peakMonth = Object.entries(salesByMonth).sort((a, b) => b[1] - a[1])[0];
+
+            // Category Analysis
+            const salesByCategory = {};
+            data.forEach(row => {
+                salesByCategory[row['Category']] = (salesByCategory[row['Category']] || 0) + row['Total Sales'];
+            });
+            const topCategory = Object.entries(salesByCategory).sort((a, b) => b[1] - a[1])[0];
+
+            // Product Analysis
+            const salesByProduct = {};
+            data.forEach(row => {
+                salesByProduct[row['Product']] = (salesByProduct[row['Product']] || 0) + row['Total Sales'];
+            });
+            const topProduct = Object.entries(salesByProduct).sort((a, b) => b[1] - a[1])[0];
+
+
+            let html = `
+                <p><strong>Performance Overview:</strong> The selected period generated a total revenue of <strong>${new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR' }).format(totalRevenue)}</strong> from <strong>${totalOrders}</strong> orders. The average order value stands at <strong>${new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR' }).format(avgOrderValue)}</strong>.</p>
+                <p><strong>Monthly trends:</strong> Performance peaked in <strong>${peakMonth[0]}</strong> with sales totaling ${new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR' }).format(peakMonth[1])}.</p>
+                <p><strong>Category Leadership:</strong> <strong>${topCategory[0]}</strong> was the leading category, contributing ${new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR' }).format(topCategory[1])} to total revenue.</p>
+                <p><strong>Top Product:</strong> The most successful product was <strong>${topProduct[0]}</strong>, with sales of ${new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR' }).format(topProduct[1])}.</p>
+            `;
+
+            document.getElementById('insightsContent').innerHTML = html;
+
+        }
+    </script>
+    <script>
         function renderChart(canvasId, type, data, options) {
             if (charts[canvasId]) {
                 charts[canvasId].destroy();
